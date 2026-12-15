@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 3 test prep</title>
+<meta name="claude:search" content="A study dashboard for an AP Art History Unit 3 test (Early Europe and Colonial Americas, works 48–80, 85, 89). Students study works grouped by period and style, drill slide IDs, take a 30-question multiple-choice practice test, and practice a timed 15-minute short essay. Styled like an illuminated manuscript in lapis blue, gold and vermilion, with a period timeline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1430);--ink:light-dark(#141821,#eef1fa);--mute:light-dark(#525a6b,#aab3cc);--lapis:light-dark(#1d3a8a,#7f9cf2);--deep:#142a66;--gold:light-dark(#a87a12,#e3b84e);--verm:light-dark(#c03a22,#ef6a4c);--panel:light-dark(#eef1f9,#172150);--line:light-dark(#d6dbe8,#2a3670);--ok:light-dark(#1d7a4a,#5ed39a);--bad:light-dark(#b3261e,#ff8a80);--e0:light-dark(#1d3a8a,#7f9cf2);--e1:light-dark(#0e7468,#4fc7b6);--e2:light-dark(#c03a22,#ef6a4c);--e3:light-dark(#a87a12,#e3b84e);--e4:light-dark(#6a2c86,#c58ee0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;line-height:1.1;margin:0}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--lapis)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+.btn{border:2px solid var(--lapis);background:var(--lapis);color:#fff;border-radius:999px;padding:8px 18px;font-weight:700;min-height:44px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--lapis)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+html{scroll-padding-top:80px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{background:var(--deep);color:#fff;border-bottom:6px solid #c3962a}
+.hd .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;padding-block:14px}
+.hd .mark{font-family:Cinzel,serif;font-weight:700;font-size:20px;color:#fff;text-decoration:none;margin-right:auto}
+.hd .mark span{color:#e3b84e}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a{color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;border:2px solid #ffffff40;min-height:44px;display:inline-flex;align-items:center;font-size:15px}
+nav a[aria-current]{background:#e3b84e;border-color:#e3b84e;color:#142a66}
+@media(min-width:900px){.hd{position:sticky;top:0;z-index:5}}
+</style>
+<header class="hd"><div class="wrap">
+<a class="mark" href="#plan">Unit 3 <span>test prep</span></a>
+<nav aria-label="Sections">
+<a href="#plan" data-v="plan">Start here</a>
+<a href="#works" data-v="works">Works by period</a>
+<a href="#ids" data-v="ids">Slide IDs</a>
+<a href="#mcq" data-v="mcq">30 MCQs</a>
+<a href="#essay" data-v="essay">Short essay</a>
+<a href="#vocab" data-v="vocab">Vocabulary</a>
+</nav>
+</div></header>
+
+<style>
+.hero{background:var(--panel);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,48px);padding-block:clamp(24px,4vw,44px)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(32px,4.6vw,50px);color:var(--lapis)}
+.hero p.lede{font-size:17px;max-width:60ch;margin:14px 0 18px}
+.parts{display:grid;gap:10px}
+.part{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:center;background:var(--bg);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--ink);border:2px solid var(--line)}
+.part:hover{border-color:var(--lapis)}
+.part b.n{font-family:Cinzel,serif;font-size:34px;color:var(--verm);text-align:center;line-height:1}
+.part b.n small{display:block;font:700 12px "Plus Jakarta Sans",sans-serif;color:var(--mute)}
+.part strong{display:block;font-size:17px}
+.part span{color:var(--mute);font-size:14px}
+.tl h2{font-size:22px;margin-bottom:4px}
+.tl p{margin:0 0 12px;color:var(--mute);font-size:14px}
+.axis{display:grid;grid-template-columns:11em minmax(0,1fr);font-size:12px;color:var(--mute)}
+.axis div{position:relative;height:18px}
+.axis i{position:absolute;transform:translateX(-50%);font-style:normal}
+.row{display:grid;grid-template-columns:11em minmax(0,1fr);align-items:center;gap:0;min-height:30px;text-decoration:none;color:var(--ink);border-radius:6px}
+.row:hover{background:var(--bg)}
+.row .lb{font-size:13px;font-weight:700;line-height:1.2;padding-right:8px}
+.row .tr{position:relative;height:22px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 10%)}
+.row .bar{position:absolute;top:3px;bottom:3px;border-radius:4px}
+.row .ct{position:absolute;top:0;font-size:11px;font-weight:800;line-height:22px;padding:0 5px;white-space:nowrap}
+@media(max-width:600px){.axis,.row{grid-template-columns:8.5em minmax(0,1fr)}.row .lb{font-size:12px}}
+</style>
+<section id="v-plan">
+<div class="hero"><div class="wrap">
+<div>
+<h1>Thirty-five works. Fourteen periods. One chunk at a time.</h1>
+<p class="lede">Your Unit 3 test covers works <b>48–80, 85 and 89</b>. Study one period at a time on the cards, then practice each part of the test below.</p>
+<div class="parts">
+<a class="part" href="#mcq"><b class="n">30<small>questions</small></b><div><strong>Multiple choice</strong><span>Practice test of 30, or a quick 10 by period. Every answer explained.</span></div></a>
+<a class="part" href="#essay"><b class="n">15<small>minutes</small></b><div><strong>Short essay</strong><span>Timed prompts with a plan, write and check clock, plus evidence banks.</span></div></a>
+<a class="part" href="#ids"><b class="n">3<small>parts each</small></b><div><strong>Slide IDs</strong><span>Name of the artwork, artist and art historical period. Flashcards and a period sort.</span></div></a>
+</div>
+</div>
+<div class="tl">
+<h2>The big picture, 200–1650 CE</h2>
+<p>Each bar is a period; the number is how many of your works belong to it. Select a period to study it.</p>
+<div class="axis"><span></span><div id="axis"></div></div>
+<div id="timeline"></div>
+</div>
+</div></div>
+
+<style>
+.band{padding-block:clamp(28px,4vw,48px)}
+.band h2{font-size:clamp(24px,3vw,32px);color:var(--lapis);margin-bottom:6px}
+.band>.wrap>p.sub{color:var(--mute);margin:0 0 20px;max-width:70ch}
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+@media(max-width:1000px){.days{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}
+.day{border-top:5px solid var(--c);background:var(--panel);border-radius:0 0 12px 12px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.day h3{font-size:18px}
+.day p{margin:0;font-size:14px}
+.day .w{font-size:13px;color:var(--mute)}
+.day button{margin-top:auto}
+.prog{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:18px;font-weight:700}
+.meter{flex:1 1 240px;height:14px;background:var(--panel);border-radius:999px;overflow:hidden;border:1px solid var(--line)}
+.meter i{display:block;height:100%;background:var(--ok);width:0}
+</style>
+<div class="band"><div class="wrap">
+<h2>A five-day plan</h2>
+<p class="sub">Seven or so works a day is manageable. For each day: read the cards, run the slide ID drill on just those works, then take a quick 10 multiple-choice questions on them. Day 5 ends with the full practice test and one timed essay.</p>
+<div class="days" id="days"></div>
+<div class="prog"><span id="progtxt">You have marked 0 of 35 works as known.</span><div class="meter"><i id="progbar"></i></div></div>
+</div></div>
+
+<style>
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.pair{border:2px solid var(--line);border-radius:12px;padding:14px 16px}
+.pair h3{font:800 16px "Plus Jakarta Sans",sans-serif;margin-bottom:6px}
+.pair p{margin:0;font-size:15px}
+.pair h3 .vs{color:var(--verm)}
+.pair h3 a{color:var(--lapis)}
+.cmp{list-style:none;margin:10px 0 0;padding:10px 0 0;border-top:1px solid var(--line);display:grid;gap:4px;font-size:14px}
+.cmp b{color:var(--mute);margin-right:10px;font-weight:700}
+</style>
+<div class="band" style="background:var(--panel)"><div class="wrap">
+<h2>Don’t mix these up</h2>
+<p class="sub">These are the pairs students confuse most often on slide IDs and multiple-choice questions. Learn the one detail that separates them. Select a title to open its study card, or open the photos of both works side by side.</p>
+<div class="pairs" id="pairs"></div>
+</div></div>
+</section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0}
+.tools input[type=search],.tools select{flex:1 1 220px;font-size:16px;padding:10px 14px;border:2px solid var(--line);border-radius:10px;background:var(--bg);min-height:44px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:2px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 12px;font-weight:600;font-size:14px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--lapis);border-color:var(--lapis);color:#fff}
+label.tg{display:inline-flex;gap:8px;align-items:center;font-weight:600;min-height:44px;cursor:pointer}
+label.tg input{width:20px;height:20px;accent-color:var(--lapis)}
+.per{margin-top:34px;border-top:6px solid var(--c);padding-top:16px}
+.per header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px 32px}
+@media(max-width:800px){.per header{grid-template-columns:minmax(0,1fr)}}
+.per h2{font-size:clamp(24px,3vw,32px);color:var(--c)}
+.per .dt{font-weight:800;color:var(--mute);margin:4px 0 8px}
+.per .spot{background:var(--panel);border-radius:10px;padding:10px 14px;margin:0;font-size:15px}
+.per ul{margin:0;padding-left:20px}
+.per .cc{font-size:15px;margin:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px;margin-top:16px;align-items:start}
+.card{border:2px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
+.card.known{border-color:var(--ok)}
+.card.hit{box-shadow:0 0 0 4px var(--gold)}
+.card .top{display:flex;gap:10px;align-items:baseline}
+.num{font-family:Cinzel,serif;font-weight:700;color:#fff;background:var(--c,var(--lapis));border-radius:8px;padding:1px 8px;font-size:15px;flex:none}
+.card h3{font:800 18px/1.25 "Plus Jakarta Sans",sans-serif}
+.id{font-size:14px;color:var(--mute);margin:0}
+.id b{color:var(--ink)}
+.hook{margin:0;font-style:italic;font-size:15px;border-left:3px solid var(--c);padding-left:10px}
+.card details{border-top:1px solid var(--line);padding-top:6px}
+.card summary{cursor:pointer;font-weight:700;min-height:36px;display:flex;align-items:center;color:var(--lapis)}
+.card details ul{margin:6px 0;padding-left:20px;font-size:15px}
+.card details li{margin-bottom:4px}
+.see{font-size:14px;background:var(--panel);border-radius:8px;padding:8px 10px;margin:6px 0}
+.vchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.vc{border:1.5px solid var(--gold);background:transparent;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700;cursor:pointer;min-height:32px}
+.vc[aria-expanded=true]{background:var(--gold);color:#fff}
+.vdef{font-size:14px;margin:4px 0 0;padding:8px 10px;border-radius:8px;background:var(--panel)}
+.foot{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-top:auto;padding-top:6px;font-size:14px}
+.lk a{font-weight:700;margin-right:12px}
+</style>
+<section id="v-works" hidden><div class="wrap band">
+<h2>Works by period and style</h2>
+<p class="sub">Each card shows the three things a slide ID asks for, plus one line to remember it by. Open “Know it for the test” for the analysis you need for multiple-choice and essay questions. Every point on a card comes from the Smarthistory article linked at its foot. Gold chips are vocabulary terms; select one to see its definition.</p>
+<div class="tools">
+<input type="search" id="wq" placeholder="Search titles, artists, ideas…" aria-label="Search works">
+<label class="tg"><input type="checkbox" id="wunk"> Hide works I know</label>
+</div>
+<div class="chips" id="wper" aria-label="Filter by period"></div>
+<div id="wlist"></div>
+<p id="wnone" hidden>No works match. Clear the search or choose “All periods.”</p>
+</div></section>
+
+<style>
+.drill{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:860px){.drill{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--panel);border-radius:16px;padding:clamp(16px,3vw,26px)}
+.panel h3{font-size:22px;color:var(--lapis);margin-bottom:8px}
+.flash{background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:18px;min-height:260px;display:flex;flex-direction:column;gap:12px}
+.flash .cnt{font-size:13px;font-weight:700;color:var(--mute)}
+.flash .clue{font-size:17px;margin:0}
+.ans{display:grid;gap:8px}
+.ans label{display:grid;grid-template-columns:24px 5.5em minmax(0,1fr);gap:8px;align-items:center;background:var(--panel);border-radius:10px;padding:8px 10px;cursor:pointer}
+.ans label input{width:20px;height:20px;accent-color:var(--ok)}
+.ans label span{font-size:13px;font-weight:700;color:var(--mute)}
+.row2{display:flex;flex-wrap:wrap;gap:8px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 14px;min-height:48px;cursor:pointer;font-weight:600}
+.opt:hover:not(:disabled){border-color:var(--lapis)}
+.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--bg))}
+.opt.badc{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--bg))}
+.opt:disabled{cursor:default;color:var(--ink)}
+.fb{font-size:15px;border-radius:10px;padding:10px 14px;background:var(--bg);border-left:4px solid var(--lapis)}
+.res{font-size:15px}
+.res ul{padding-left:20px}
+.note{border-left:5px solid var(--verm);background:var(--panel);border-radius:0 10px 10px 0;padding:12px 16px;margin:8px 0 14px;max-width:70ch;font-size:16px}
+</style>
+<section id="v-ids" hidden><div class="wrap band">
+<h2>Slide IDs: title, artist, period</h2>
+<p class="sub">On the test you will see an image and write the <b>name of the artwork</b>, the <b>artist</b> and the <b>art historical period</b>. If no artist is known, the card says so; ask your teacher whether to give the culture or dynasty instead. Open the photos link, say your answer out loud, then reveal and mark what you got right.</p>
+<div class="tools">
+<select id="dper" aria-label="Choose which works to drill"></select>
+<button class="btn" id="dstart">Start drill</button>
+</div>
+<div class="drill">
+<div class="panel">
+<h3>Flashcards</h3>
+<div class="flash" id="flash"><p class="clue">Choose a set of works above and select Start drill.</p></div>
+</div>
+<div class="panel">
+<h3>Period sort</h3>
+<p style="margin:0 0 10px;font-size:15px">Attribution practice: which period does each work belong to?</p>
+<div class="flash" id="sort"></div>
+</div>
+</div>
+</div></section>
+
+<section id="v-mcq" hidden><div class="wrap band">
+<h2>Multiple-choice practice</h2>
+<p class="note" role="note"><b>For practice only.</b> These questions are not the ones that will appear on your Unit 3 summative assessment. Use them to check what you know and find the periods to review.</p>
+<p class="sub">Your test has 30 questions. The practice test draws 30 from a bank that covers every work, in random order. Questions and explanations are based on the Smarthistory articles linked on each work card. A quick 10 lets you check one study day. After each answer you get the reasoning, and at the end, a list of the periods to review.</p>
+<div class="tools">
+<button class="btn" id="m30">Practice test: 30 questions</button>
+<select id="mper" aria-label="Quick 10 on which works"></select>
+<button class="btn ghost" id="m10">Quick 10</button>
+</div>
+<div class="panel" style="max-width:820px"><div class="flash" id="mbox"><p class="clue">Choose the practice test or a quick 10 to begin.</p></div></div>
+</div></section>
+
+<style>
+.ess{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px;align-items:start}
+@media(max-width:900px){.ess{grid-template-columns:minmax(0,1fr)}}
+.steps{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;font-size:15px}
+.steps b.k{font-family:Cinzel,serif;font-size:22px;color:#fff;background:var(--verm);border-radius:10px;text-align:center;line-height:40px}
+.clock{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:6px 0 10px}
+.clock .t{font:700 44px Cinzel,serif;color:var(--lapis);min-width:4ch}
+.clock .ph{font-weight:800}
+.phase{display:flex;height:12px;border-radius:999px;overflow:hidden;background:var(--line);flex:1 1 100%}
+.phase i{display:block;height:100%}
+.prompt{background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:16px}
+.prompt .ty{font-size:13px;font-weight:800;color:var(--verm)}
+.prompt h3{font:800 19px/1.3 "Plus Jakarta Sans",sans-serif;margin:4px 0 8px;color:var(--ink)}
+.prompt ol{padding-left:22px;margin:8px 0}
+textarea{width:100%;min-height:220px;font:16px/1.55 "Plus Jakarta Sans",sans-serif;border:2px solid var(--line);border-radius:12px;padding:12px;background:var(--bg);color:var(--ink);resize:vertical}
+.wc{font-size:13px;color:var(--mute)}
+details.hint{margin-top:10px;background:var(--panel);border-radius:10px;padding:8px 12px}
+details.hint summary{font-weight:700;cursor:pointer;min-height:36px;display:flex;align-items:center}
+</style>
+<section id="v-essay" hidden><div class="wrap band">
+<h2>The 15-minute short essay</h2>
+<p class="sub">Short essays on this unit ask for contextual analysis or for continuity and change. Both reward the same moves: a defensible claim, specific evidence, and an explanation of how the evidence proves the claim. The evidence banks are drawn from Smarthistory.</p>
+<div class="ess">
+<div class="panel">
+<h3>How to spend 15 minutes</h3>
+<ol class="steps">
+<li><b class="k">3</b><div><b>Plan (3 min).</b> Identify the work fully: title, artist or culture, period, date. Underline the task verbs. Jot one claim and three pieces of evidence.</div></li>
+<li><b class="k">10</b><div><b>Write (10 min).</b> Open with your claim. It must take a position, be arguable, and not just restate the prompt. Then give each piece of evidence followed by “this shows… because…”.</div></li>
+<li><b class="k">2</b><div><b>Check (2 min).</b> Did you answer every part? Did you name the tradition and its traits (for continuity and change)? Did you explain, not just describe?</div></li>
+</ol>
+<h3 style="margin-top:20px">Strong evidence is specific</h3>
+<p style="margin:0;font-size:15px"><b>Weak:</b> “The painting has a lot of symbols.”<br><b>Strong:</b> “Campin places a snuffed candle and lilies in a Flemish living room, so the Annunciation is set in the viewer’s own world.”</p>
+<h3 style="margin-top:20px">Continuity and change, step by step</h3>
+<p style="margin:0;font-size:15px">1. Name the tradition (for example, medieval altarpieces). 2. Give one or two traits of that tradition. 3. Show where the work keeps them (continuity). 4. Show where it breaks from them (change). 5. Explain <i>why</i>: new patrons, new materials, new beliefs, new ideas about how art should move viewers.</p>
+</div>
+<div>
+<div class="tools" style="margin-top:0">
+<select id="eprompt" aria-label="Choose an essay prompt"></select>
+<button class="btn ghost" id="erand">Random prompt</button>
+</div>
+<div class="prompt" id="ebox"></div>
+<div class="clock"><span class="t" id="etime">15:00</span><span class="ph" id="ephase">Ready</span>
+<button class="btn" id="ego">Start timer</button><button class="btn ghost" id="ereset">Reset</button>
+<div class="phase" aria-hidden="true"><i style="width:20%;background:var(--gold)"></i><i style="width:66.7%;background:var(--lapis)"></i><i style="width:13.3%;background:var(--verm)"></i></div></div>
+<textarea id="etext" aria-label="Write your essay here" placeholder="Write your essay here. It stays in this browser only."></textarea>
+<div class="row2" style="justify-content:space-between;align-items:center;margin-top:6px"><span class="wc" id="ewc">0 words</span><button class="btn ghost" id="ecopy">Copy my essay</button></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.vt{border:2px solid var(--line);border-radius:12px;padding:12px 14px}
+.vt h3{font:800 17px "Plus Jakarta Sans",sans-serif;color:var(--lapis)}
+.vt .c{font-size:12px;font-weight:700;color:var(--mute)}
+.vt p{margin:4px 0;font-size:15px}
+.vt .ws{font-size:14px}
+.vt .ws a{font-weight:700;margin-right:8px;white-space:nowrap}
+.study .vt p.d{filter:blur(6px);cursor:pointer}
+.study .vt.show p.d{filter:none}
+.vt.hit{box-shadow:0 0 0 4px var(--gold)}
+.extra{margin-top:36px}
+.extra h2{font-size:24px}
+</style>
+<section id="v-vocab" hidden><div class="wrap band">
+<h2>Vocabulary</h2>
+<p class="sub">These are the 41 terms from your <a href="https://ap-art-history-unit3-vocab.vercel.app/" target="_blank" rel="noopener">Unit 3 vocabulary lab</a>. The numbers link to the works that illustrate each term. Turn on study mode to hide the definitions and quiz yourself.</p>
+<div class="tools">
+<input type="search" id="vq" placeholder="Search terms…" aria-label="Search terms">
+<label class="tg"><input type="checkbox" id="vstudy"> Study mode: hide definitions</label>
+</div>
+<div class="chips" id="vcat"></div>
+<div class="vgrid" id="vgrid" style="margin-top:16px"></div>
+<div class="extra">
+<h2>Also used on the work cards</h2>
+<p class="sub">These are not in the vocabulary lab, but they come up in the course framework and on the cards. Knowing them makes your essay evidence more precise.</p>
+<div class="vgrid" id="xgrid"></div>
+</div>
+</div></section>
+
+<style>
+footer{border-top:6px solid #c3962a;background:var(--panel);padding-block:20px;font-size:14px;color:var(--mute)}
+</style>
+<footer><div class="wrap">Sources: the analysis on every card, the multiple-choice explanations, the period summaries and the essay evidence are drawn from Smarthistory; each card links to its article. Identification lines (title, artist, date, medium) follow the College Board AP Art History Course and Exam Description, since that is what the test uses; Smarthistory sometimes gives slightly different dates. Vocabulary definitions come from the Unit 3 vocabulary lab. Photo links open Wikimedia Commons. Progress and essay drafts are saved only in this browser.</div></footer>
+
+<script>
+{
+const ERAS=["Late Antique and Byzantine","Early medieval and Islamic","Romanesque, Gothic and late medieval","Renaissance and Reformation","Baroque"];
+const P=[
+{id:"ec",n:"Early Christian (Late Antique)",s:200,e:500,er:0,d:"c. 200–500 CE",look:["Roman painting styles and building types reused for Christian meaning","A new visual language of salvation: the Good Shepherd, praying figures, Bible stories","Basilica churches with a long axis to the altar and light as a symbol of the divine"],spot:"Spot it: Roman-looking but simple; Christian symbols of salvation and hope.",cc:"Continuity: Roman fresco and the Roman basilica plan, even reused Roman columns. Change: new Christian content about salvation and the afterlife."},
+{id:"byz",n:"Byzantine",s:500,e:700,er:0,d:"c. 500–700 CE for your works (empire lasts to 1453)",look:["Shimmering mosaic and luxury materials such as purple and gold","Frontal, flat, floating figures that leave classical naturalism behind","Domed and centrally planned churches that assert imperial power"],spot:"Spot it: glittering mosaics, frontal figures, domes, purple and gold.",cc:"Continuity: Roman engineering, mosaic and painting. Change: a spiritual, otherworldly style replaces lifelike space."},
+{id:"mig",n:"Early medieval: migratory and Hiberno-Saxon",s:500,e:800,er:1,d:"c. 500–800 CE",look:["Precious metalwork that signals rank and wealth","Animal forms and dense interlace","Christian Gospel books that blend Irish, Roman and Anglo-Saxon traditions"],spot:"Spot it: red and gold, birds and knotwork, intricate pattern.",cc:"Continuity: metalwork-style ornament. Change: that ornament moves onto the pages of Christian Gospel books."},
+{id:"isl",n:"Islamic Spain (Umayyad and Nasrid)",s:750,e:1492,er:1,d:"Umayyad Córdoba from 756; Nasrid 1232–1492",look:["Geometric and plant ornament and calligraphy in religious spaces","Two-tiered horseshoe arches; muqarnas domes; water in courtyards","Figural imagery on luxury court objects such as carved ivory"],spot:"Spot it: repeating pattern, Arabic script, striped arches or honeycomb domes.",cc:"Continuity: recycled Roman columns and the Visigothic horseshoe arch. Change: a distinct Islamic style built from local traditions."},
+{id:"rom",n:"Romanesque",s:1000,e:1150,er:2,d:"c. 1000–1150 CE",look:["Ancient Roman round arches and barrel vaults","Pilgrimage churches built around relics","Sculpture and narrative art that teach and warn"],spot:"Spot it: round-arched stone, a carved Last Judgment over the door, a long narrative strip.",cc:"Continuity: Roman arches and vaults. Change: churches planned for crowds of pilgrims."},
+{id:"got",n:"Gothic",s:1140,e:1400,er:2,d:"c. 1140–1400 CE",look:["Pointed arches, rib vaults and flying buttresses","Walls opened up for stained glass: light as the divine, heaven on earth","Royal patronage of luxury manuscripts"],spot:"Spot it: soaring height, pointed arches, blue stained glass, gold-ground roundels.",cc:"Continuity: cruciform plan and sculpted portals. Change: engineering that trades heavy walls for light."},
+{id:"lmed",n:"Late medieval",s:1300,e:1400,er:2,d:"c. 1300–1400 CE",look:["The suffering Christ (Christus patiens) meant to stir empathy","Giotto gives figures weight, real space and individual grief","Gothic figure style shared by Christian and Jewish manuscripts"],spot:"Spot it: intense emotion; slender Gothic figures on gold; or Giotto’s solid mourners.",cc:"Continuity: religious subjects. Change: human emotion and naturalism, moving toward the Renaissance."},
+{id:"nren",n:"Northern Renaissance",s:1400,e:1550,er:3,d:"c. 1400–1550 CE",look:["Oil paint perfected for realism: texture, light and tiny detail","Everyday objects that carry religious meaning","Merchant patrons; prints that spread images widely"],spot:"Spot it: Flemish or German interiors, crisp detail, symbols everywhere.",cc:"Continuity: altarpieces and religious devotion. Change: domestic settings, oil paint, portraits and prints."},
+{id:"eren",n:"Early Italian Renaissance",s:1400,e:1490,er:3,d:"c. 1400–1490 CE (mostly Florence)",look:["Humanism and the revival of Greek and Roman forms","Linear perspective, contrapposto, classical orders","Competing merchant and banking families as patrons; mythology returns"],spot:"Spot it: Florence, pilasters and domes, idealized bodies, pagan gods.",cc:"Continuity: Christian subjects remain central. Change: classical antiquity becomes the model."},
+{id:"hren",n:"High Renaissance",s:1495,e:1520,er:3,d:"c. 1495–1520 CE",look:["Calm, unified compositions built on triangles and pyramids","Total command of perspective and anatomy","Popes and dukes as patrons; the artist as genius"],spot:"Spot it: Leonardo, Michelangelo, Raphael; grand, balanced, idealized.",cc:"Continuity: Early Renaissance humanism. Change: greater scale, unity and idealization."},
+{id:"ven",n:"Venetian Renaissance",s:1500,e:1600,er:3,d:"c. 1500–1600 CE",look:["Celebrated use of color","Soft modeling in layered, translucent oil glazes","The reclining nude as an independent subject for private patrons"],spot:"Spot it: warm color, glowing flesh, luxurious fabrics.",cc:"Continuity: the classical nude. Change: color and soft light build the form."},
+{id:"man",n:"Mannerism",s:1520,e:1600,er:3,d:"c. 1520–1600 CE",look:["Elongated, distorted proportions","No clear perspective; weightless figures","Elegance and complexity over naturalism"],spot:"Spot it: no ground, no horizon, figures that seem to float and dance.",cc:"Continuity: High Renaissance skill. Change: the rules of proportion and perspective are set aside."},
+{id:"ref",n:"Reformation",s:1517,e:1600,er:3,d:"from 1517 CE",look:["Luther’s challenge to the Catholic Church","Images allowed when they teach correct doctrine","Mass-produced prints that spread ideas widely"],spot:"Spot it: a print, a split composition, text under the image.",cc:"Continuity: religious subjects. Change: images become teaching tools rather than objects of devotion."},
+{id:"bar",n:"Italian Baroque",s:1600,e:1700,er:4,d:"c. 1600–1700 CE",look:["Counter-Reformation art meant to move and persuade","Realism and dramatic light-dark contrast","Theatrical works that pull the viewer into their space"],spot:"Spot it: spotlight light, ordinary people, frozen climactic moments.",cc:"Continuity: classical forms and Renaissance skill. Change: emotion, theatricality and the viewer’s experience come first."}
+];
+const SH="https://smarthistory.org/";
+const W=[
+{n:48,t:"Catacomb of Priscilla",a:"Unknown artists",p:"ec",d:"c. 200–400 CE",m:"Excavated tufa and fresco",pl:"Rome, Italy",u:"catacomb-of-priscilla-rome/",see:"Rough underground rooms and tunnels with faded red-brown and green wall paintings: a young shepherd with a sheep on his shoulders, a woman with both arms raised.",h:"A Roman villa’s underground cemetery holds some of the earliest Christian art.",k:["An underground burial complex cut into soft tufa, with burial niches (loculi) and larger rooms (cubicula). It began on the property of a wealthy Roman woman, Priscilla.","Holds some of the earliest Christian art. Its themes center on salvation: the Good Shepherd stands for Christ caring for his flock; the orant figure prays with eyes toward heaven.","The “Greek Chapel” got its name only because Greek letters were found there.","Christians were not hiding here: these were ordinary burial places known to the community. The painters worked in Roman styles while inventing a new Christian visual language."],q:"Catacomb of Priscilla"},
+{n:49,t:"Santa Sabina",a:"Unknown architect",p:"ec",d:"c. 422–432 CE",m:"Brick and stone, wooden roof",pl:"Rome, Italy",u:"santa-sabina/",see:"A long, bright hall with rows of white columns and arches, high windows, and an apse at the far end.",h:"A Roman civic hall becomes a church, complete with recycled pagan columns.",k:["Adapts the Roman basilica, a building used for law courts: nave, side aisles, clerestory windows and an apse where the altar sits.","A strong central axis leads from the entrance to the altar, suited to large communal worship.","Its columns are spolia, reused from a pagan building, showing continuity with the older tradition.","Light, filtered through a crystalline form of gypsum rather than glass, was a symbol of the divine. The carved wooden doors may hold one of the very first images of the Crucifixion."],q:"Santa Sabina Rome"},
+{n:50,t:"Vienna Genesis: Rebecca and Eliezer at the Well; Jacob Wrestling the Angel",a:"Unknown artist",p:"byz",d:"Early sixth century CE",m:"Tempera, gold and silver on purple vellum",pl:"",u:"rebecca-and-eliezer-at-the-well-vienna-genesis/",see:"A purple page with silver writing and small figures; the same woman appears twice, walking to a well and then giving water; a reclining nude figure pours water.",h:"Purple pages mean royalty; one picture shows more than one moment.",k:["A luxury Greek copy of Genesis: silver ink on parchment dyed purple, the color of royalty and empire.","Rebecca is shown twice in one image, two episodes of the story, a common medieval practice.","The reclining nude personifies the source of the well’s water, a holdover from Greek and Roman art.","The oldest surviving well-preserved illustrated biblical book. Its artist, perhaps working in Syria or Constantinople, was caught between classical realism and medieval symbolism."],q:"Vienna Genesis Rebecca Eliezer"},
+{n:51,t:"San Vitale",a:"Unknown architect",p:"byz",d:"c. 526–547 CE",m:"Brick, marble and stone veneer; mosaic",pl:"Ravenna, Italy",u:"san-vitale/",see:"An octagonal brick church; inside, glittering mosaics of an emperor holding a gold bowl among clergy and soldiers, and an empress holding a chalice.",h:"Justinian and Theodora appear in Ravenna in mosaic, though they never went there.",k:["A centrally planned octagon with an ambulatory and an upper gallery, unlike the usual cross-shaped church. Begun under Ostrogothic rule, it reflects Byzantine efforts to reassert control over Italy.","Justinian holds the bowl for the bread, with Bishop Maximianus (labeled), clergy and soldiers bearing a Chi-Rho shield. Smarthistory notes the panel balances church, administration and army, and may hint at tension between emperor and bishop.","Theodora carries the chalice for the wine. Justinian and Theodora never came to Ravenna; the mosaics assert their authority there.","Flat, frontal, floating figures leave classical naturalism behind. Impost blocks above the capitals carry the arches; the whole program centers on sacrifice, the Eucharist and paradise."],q:"San Vitale Ravenna Justinian"},
+{n:52,t:"Hagia Sophia",a:"Anthemius of Tralles and Isidorus of Miletus",p:"byz",d:"532–537 CE",m:"Brick and ceramic elements with stone and mosaic veneer",pl:"Constantinople (Istanbul)",u:"hagia-sophia-istanbul/",u2:"hagia-sophia-as-a-mosque/",see:"A colossal dome ringed with windows, surrounded by four slender minarets added later; inside, light pours around the base of the dome.",h:"A dome that seems suspended from heaven on a ring of 40 windows.",k:["Built for Justinian to replace a church destroyed in the Nika revolt of 532; the name means “Holy Wisdom.” Its designers were theoreticians of geometry and physics.","Combines a centrally planned space with a long basilica. Pendentives carry the round dome over a square base; 40 windows at its base make it seem to float.","Originally avoided figural imagery: gold mosaic, colored marble revetment and deeply carved capitals. The first dome partly collapsed after an earthquake and was rebuilt taller.","After the Ottoman conquest of 1453 it became a mosque and gained slender “pencil” minarets; it was made a museum in 1934. Ottoman architects were strongly influenced by its dome."],q:"Hagia Sophia"},
+{n:53,t:"Merovingian looped fibulae",a:"Unknown artist",p:"mig",d:"Mid-sixth century CE",m:"Silver gilt worked in filigree, with inlays of garnets and other stones",pl:"",u:"merovingian-looped-fibulae/",see:"A matching pair of brooches: a semicircle with radiating loops on top, a long body, bird heads and a fish shape, studded with red.",h:"Status pins with Roman eagles, and a lesson in how fragile our knowledge is.",k:["Fibulae are pins that fasten garments; they also signaled rank, status and wealth.","Bird heads identified as eagles, a Roman symbol the Merovingians took up as Roman authority declined; a fish motif may carry Christian meaning, though that is uncertain.","The CED lists garnet inlays, but Smarthistory’s video points out the red is actually enamel (ground glass fused by heat).","Found at Jouy-le-Comte, north of Paris. Smarthistory uses them to show how fragile historical knowledge can be."],q:"Merovingian looped fibulae"},
+{n:54,t:"Virgin (Theotokos) and Child between Saints Theodore and George",a:"Unknown artist",p:"byz",d:"Sixth or early seventh century CE",m:"Encaustic on wood",pl:"Saint Catherine’s Monastery, Sinai",u:"virgin-theotokos-and-child-between-saints-theodore-and-george/",see:"A painted wooden panel: Mary enthroned with the Christ child, two soldier saints on either side, two angels behind looking up to a hand and a beam of light.",h:"An icon that leads your eye upward, from earth to heaven.",k:["An encaustic icon preserved at Saint Catherine’s Monastery, Mount Sinai. It leads the viewer upward and inward to the spiritual realm.","Mary sits enthroned as Theotokos; the soldier saints Theodore and George flank her.","A “hierarchy of bodies”: the saints are grounded, the Virgin is elevated, the angels are ethereal and gaze up to the hand of God, whose light falls on Mary.","Selectively classicizing: Mary’s face is convincingly modeled, but the space is ambiguous, setting the scene apart from the viewer’s world."],q:"Virgin Theotokos Child Theodore George Sinai icon"},
+{n:55,t:"Lindisfarne Gospels: Saint Matthew cross-carpet page; Saint Luke portrait page; Saint Luke incipit page",a:"Unknown artist (very likely Eadfrith, bishop of Lindisfarne)",p:"mig",d:"c. 700 CE",m:"Ink, pigments and gold on vellum",pl:"",u:"the-lindisfarne-gospels/",see:"A page of knotted snakes and birds around a cross; a seated evangelist with a winged calf; a huge ornamented first letter outlined in red dots.",h:"Irish, Roman and Anglo-Saxon traditions woven onto one page.",k:["Made on the island of Lindisfarne off Northumbria to honor God and Saint Cuthbert. A colophon written centuries later names Eadfrith as writer.","The cross-carpet page weaves snakes, birds and knots around a cross; its ornament recalls Anglo-Saxon metalwork such as Sutton Hoo and may have encouraged meditation.","Luke’s portrait draws on late Roman author portraits; a blue-winged calf, his symbol, flies above. The incipit page opens Luke with a huge letter Q surrounded by tiny red dots.","In the 10th century the priest Aldred added an Old English translation above the Latin. After a Viking attack in 793 the book was carried to safety."],q:"Lindisfarne Gospels"},
+{n:56,t:"Great Mosque",a:"Unknown architects",p:"isl",d:"c. 785–786 CE",m:"Stone masonry",pl:"Córdoba, Spain (Umayyad)",u:"the-great-mosque-of-cordoba/",see:"A forest of columns supporting two-tiered horseshoe arches striped in stone and red brick; a gold-mosaic mihrab niche.",h:"A forest of striped arches on recycled Roman columns.",k:["Abd al-Rahman I, an Umayyad prince who fled to Spain after the Abbasids overthrew his family, founded it in 786 and tried to recreate the grandeur of Damascus.","The site’s layered history: a Roman temple, then a Visigothic church, then a mosque, then a church again (the Mezquita-Catedral).","A hypostyle prayer hall of recycled Roman columns and two-tiered arches of stone and red brick; the horseshoe arch was already common in Visigothic architecture.","Expanded over about two centuries. The mihrab, built under al-Hakam II, glitters with gold mosaic. It has been a cathedral since Córdoba was conquered in 1236; a cathedral was built in its center in the 16th century."],q:"Great Mosque of Cordoba"},
+{n:57,t:"Pyxis of al-Mughira",a:"Unknown artist",p:"isl",d:"c. 968 CE",m:"Ivory",pl:"Umayyad Spain",u:"pyxis-of-al-mughira/",see:"A small carved ivory cylinder with a domed lid; eight-lobed medallions with a lute player, lions attacking bulls, falconers and figures on horseback, and Arabic script around the lid.",h:"A coming-of-age gift with a message: the Umayyads are the rightful rulers.",k:["A gift to al-Mughira, youngest son of the caliph Abd al-Rahman III, at eighteen, perhaps for his coming of age. Probably carved in the royal workshops of Madinat al-Zahra.","A pyxis is a box for cosmetics or perfume; ivory was prized, and such objects marked royal milestones.","Eight-lobed medallions show a lute player, lions attacking bulls, falconers and date-picking. Royal symbols such as falcons assert Umayyad legitimacy against the Abbasids.","A Kufic inscription blesses al-Mughira and dates the box. He was later executed in a succession dispute; the box survived."],q:"Pyxis of al-Mughira"},
+{n:58,t:"Church of Sainte-Foy",a:"Unknown architects",p:"rom",d:"Church c. 1050–1130 CE; reliquary ninth century with later additions",m:"Stone; stone and paint (tympanum); gold, silver, gemstones and enamel over wood (reliquary)",pl:"Conques, France",u:"church-and-reliquary-of-saintefoy-france/",see:"A stone church with a barrel-vaulted nave; over the door, a crowded carved Last Judgment; a small gold seated figure covered in gems.",h:"A golden girl-saint brought pilgrims, and wealth, to a small town.",k:["A Romanesque pilgrimage church and abbey on the route to Santiago de Compostela, with a barrel-vaulted nave lined with arches.","Its cruciform plan helped control crowds, with radiating chapels where pilgrims visited saints’ shrines.","The tympanum Last Judgment warned all who entered: Christ points up to the orderly saved and down to the chaotic damned. Saint Foy kneels on the Paradise side.","The reliquary held the remains of Saint Foy, a child martyr; its face is thought to come from a Roman statue (spolia). Monks plotted to take the relic from Agen, and pilgrims donated gems to it."],q:"Sainte-Foy Conques"},
+{n:59,t:"Bayeux Tapestry",a:"Unknown embroiderers",p:"rom",d:"c. 1066–1080 CE",m:"Embroidery on linen",pl:"English or Norman",u:"the-bayeux-tapestry/",see:"A long linen strip with stitched soldiers on horseback, ships and a banquet, Latin words above, animals in the borders.",h:"Not woven: an almost 230-foot embroidered chronicle and piece of propaganda.",k:["Almost 230 feet long and embroidered, not woven.","Seventy-five scenes with Latin inscriptions (tituli) tell of the Norman Conquest and the Battle of Hastings in 1066, favoring the Norman side.","A continuous narrative across three zones; the borders show animals, Aesop’s fables and the dead, commenting on the main action.","Likely commissioned by Bishop Odo of Bayeux, William’s half-brother, and probably stitched by Anglo-Saxon embroiderers. Part chronicle, part propaganda, it records 11th-century armor, ships and meals."],q:"Bayeux Tapestry"},
+{n:60,t:"Chartres Cathedral",a:"Unknown architects",p:"got",d:"Original c. 1145–1155 CE; reconstructed c. 1194–1220 CE",m:"Limestone, stained glass",pl:"Chartres, France",u:"cathedral-of-notre-dame-de-chartres-part-1-of-3/",see:"A soaring cathedral with two mismatched spires, flying buttresses, rose windows and deep blue stained glass; tall, column-like statues beside the doors.",h:"Mary’s tunic and the west front survived the fire; the rest rose again in light.",k:["A major pilgrimage destination because it held the tunic the Virgin Mary was believed to have worn.","In 1194 a fire destroyed most of the church; the west front and the tunic survived.","Gothic engineering: pointed arches and rib vaults channel weight to piers, and flying buttresses brace the walls, so walls open up for stained glass, an image of heaven on earth.","Famous for its blue glass, including the window known as the Blue Virgin. The west portal’s jamb figures are elongated and column-like, angled inward to invite you in."],q:"Chartres Cathedral"},
+{n:61,t:"Dedication Page with Blanche of Castile and King Louis IX of France; Scenes from the Apocalypse, from Bibles moralisées",a:"Unknown artists",p:"got",d:"c. 1225–1245 CE",m:"Ink, tempera and gold leaf on vellum",pl:"France",u:"saint-louis-bible-moralized-bible-or-bible-moralisee/",see:"A gold-ground page: a queen and a young king enthroned under arches above a cleric and a craftsman; another page of stacked roundels.",h:"A queen regent commissions a book to train her son to rule.",k:["Blanche of Castile ruled as regent while her son Louis IX was a minor; they sit together above.","Below, a tonsured cleric points at a craftsman working on medallions; scholars debate whether he is a scribe or an illuminator.","Each unit pairs a Bible excerpt and its roundel with a moral commentary and its own image. These books were among the most expensive manuscripts ever made.","Probably commissioned by Blanche to train Louis in biblical knowledge and moral rule. Its composition echoes the Coronation of the Virgin, presenting the monarchy as divinely sanctioned."],q:"Blanche of Castile Louis IX Bible moralisee"},
+{n:62,t:"Röttgen Pietà",a:"Unknown artist",p:"lmed",d:"c. 1300–1325 CE",m:"Painted wood",pl:"Germany",u:"roettgen-pieta/",see:"A painted wooden sculpture of a grieving Mary holding the emaciated body of Christ, with gaping, bloody wounds.",h:"Taut skin, exposed ribs, a bleeding wound: Christ suffers as a human.",k:["A late Gothic German sculpture that keeps much of its original paint; Dr. Ross notes many such works were in German convents.","Shows the shift from the triumphant Christ (Christus triumphans) to the suffering Christ (Christus patiens), driven by mystics and devotional writers.","Mary is human, not a serene queen of heaven: she looks angry and confused, with no hint of the coming resurrection.","Vivid three-dimensional wounds and painted blood make viewers feel present at the Passion, building empathy and a personal connection with God."],q:"Röttgen Pietà"},
+{n:63,t:"Arena (Scrovegni) Chapel, including Lamentation",a:"Giotto di Bondone (frescoes); unknown architect",p:"lmed",d:"Chapel c. 1303 CE; fresco c. 1305 CE",m:"Brick (architecture) and fresco",pl:"Padua, Italy",u:"giotto-arena-scrovegni-chapel-part-3-of-4/",u2:"giotto-arena-scrovegni-chapel-part-4-of-4/",see:"A barrel-vaulted chapel with a blue ceiling and gold stars, walls covered in rows of painted scenes; in one, mourners bend over Christ’s body below a rocky hill.",h:"Giotto gives grief weight and space: late medieval moving toward the Renaissance.",k:["Enrico Scrovegni, a banker whose father was also a banker, hired Giotto. In the Last Judgment, money lenders appear hanged in Hell, and Scrovegni offers the chapel to the Virgin.","Lamentation: Mary holds her dead son. The figures have gravity and weight, and two are seen only from behind.","A rocky hill moves our eye down to Mary and Christ; mourners and angels grieve in individual ways.","The scene pairs with Jonah, whose story prefigures the death and resurrection of Christ. Smarthistory sees it as late medieval art moving toward the Renaissance."],q:"Scrovegni Chapel Giotto Lamentation"},
+{n:64,t:"Golden Haggadah (The Plagues of Egypt, Scenes of Liberation and Preparation for Passover)",a:"Unknown artists",p:"lmed",d:"c. 1320 CE",m:"Pigments and gold leaf on vellum",pl:"Northern Spain, probably Barcelona",u:"the-golden-haggadah/",see:"Pages divided into small scenes with slender figures on gold patterned backgrounds: plagues, a family cleaning the house, Miriam with a timbrel.",h:"A Passover book in Gothic style: Jewish art and Gothic art at once.",k:["A haggadah is read at the Passover seder to retell the Exodus; this one has 56 miniatures on gold-leaf backgrounds.","Its long, flowing Gothic figures closely resemble Christian manuscripts such as the Bible of Saint Louis, so whether its artists were Jewish is debated.","Cross-cultural borrowing: Miriam’s timbrel bears an Islamic motif, typical of medieval Spain, where Jews, Christians and Muslims lived together.","Certainly owned by a wealthy Jewish family; its pristine condition suggests display or ceremony more than everyday use."],q:"Golden Haggadah"},
+{n:65,t:"Alhambra",a:"Unknown architects",p:"isl",d:"1354–1391 CE",m:"Whitewashed adobe stucco, wood, tile, paint and gilding",pl:"Granada, Spain (Nasrid Dynasty)",u:"the-alhambra/",u2:"muqarnas/",see:"A hilltop fortress-palace; a courtyard with a fountain on twelve stone lions; a dome of thousands of honeycomb cells; walls carved with lace-like stucco and script.",h:"Plain fortress walls outside; a dazzling palace of water and pattern inside.",k:["Built by the Nasrid dynasty, the last Muslims to rule in Spain; the name means “red fort.” A walled city within a city.","Plain fortress exteriors hide richly decorated interiors of tile, carved stucco and calligraphy, including the Nasrid motto “no conqueror but God.”","Water is central: in the Court of the Lions, a marble basin rests on twelve carved lions, where water channels form a cross.","The Hall of the Two Sisters has a muqarnas dome; poetry on its walls refers to “rotating heavens.” In 1492 the Catholic monarchs took Granada and left the complex largely intact."],q:"Alhambra Granada"},
+{n:66,t:"Annunciation Triptych (Merode Altarpiece)",a:"Workshop of Robert Campin",p:"nren",d:"1427–1432 CE",m:"Oil on wood",pl:"Flanders",u:"robert-campin-merode-altarpiece/",see:"Three hinged panels: kneeling donors in a walled garden on the left, Mary in a Flemish living room in the center, Joseph making mousetraps in a workshop on the right.",h:"The Annunciation happens in a Flemish living room, full of hidden meanings.",k:["About two feet tall, made for private prayer at home; it may have been painted on speculation rather than commissioned.","Placing the sacred event in a contemporary home makes it feel close. Prosperity in the Burgundian Netherlands fed demand for such paintings.","Ordinary objects carry meaning: a shiny pot reflecting the window stands for Mary’s purity; Joseph’s mousetrap recalls Augustine, “the cross of the Lord was the devil’s mousetrap.” A tiny figure carrying a cross flies in on golden rays.","Oil paint lets the workshop render metal, rust, smoke and light. The space bends the rules of perspective, but the distortions pull us into the room."],q:"Merode Altarpiece"},
+{n:67,t:"Pazzi Chapel",a:"Filippo Brunelleschi (architect)",p:"eren",d:"c. 1429–1461 CE",m:"Masonry",pl:"Basilica di Santa Croce, Florence, Italy",u:"filippo-brunelleschi-pazzi-chapel-florence/",see:"A white interior divided by gray-green stone pilasters and arches into clear geometry, with a dome and colorful round ceramic medallions.",h:"Geometry as an image of divine order.",k:["Commissioned by the Pazzi, rival bankers to the Medici, as a chapter house and family burial space.","Gray-green pietra serena against white walls makes the space look like an architectural drawing.","Ancient Roman vocabulary: Corinthian pilasters, round arches, a dome with an oculus on pendentives, in contrast to the Gothic church of Santa Croce next door.","Glazed terracotta roundels from the della Robbia workshop show the Evangelists and Apostles. Traditionally credited to Brunelleschi, though some scholars think a later architect changed much of it."],q:"Pazzi Chapel"},
+{n:68,t:"The Arnolfini Portrait",a:"Jan van Eyck",p:"nren",d:"c. 1434 CE",m:"Oil on wood",pl:"Bruges, Flanders",u:"jan-van-eyck-the-arnolfini-portrait/",see:"A couple in rich clothes in a small room: a brass chandelier with one lit candle, a little dog, oranges, a round convex mirror on the back wall.",h:"Marriage portrait or memorial? A mirror, a dog, and “Jan van Eyck was here.”",k:["An Italian merchant in Bruges and his wife; fur-lined clothing, oranges and the carpet display their wealth.","The mirror reflects two figures in the doorway beneath the inscription “Johannes van Eyck was here,” suggesting the artist as witness. Tiny Passion scenes decorate the mirror’s frame.","Its meaning is contested: a wedding, a portrait of a couple already married, a memorial to a wife who had died, or a record giving the wife legal authority.","Possible symbols (hedged by Smarthistory): the single candle for God’s presence, the dog for fidelity, removed shoes for a sacred event. Thin oil glazes create luminous color. She is not pregnant; her silhouette reflects fashion."],q:"Arnolfini Portrait"},
+{n:69,t:"David",a:"Donatello",p:"eren",d:"c. 1440–1460 CE",m:"Bronze",pl:"Florence, Italy",u:"donatello-david/",see:"A slim nude bronze youth in a laurel-trimmed hat, holding a sword, with a giant’s severed head at his feet.",h:"The earliest known freestanding nude since antiquity, for the Medici.",k:["The earliest known freestanding nude sculpture since antiquity, standing in contrapposto. Hard to date.","No commission record survives, but it stood in the Medici palace courtyard by 1469 and was likely a Medici commission; it was visible from the street.","David was a symbol of the Florentine Republic and resistance to tyranny; the Medici used it to present themselves as defenders of liberty.","Nude like an ancient bronze, yet a Christian hero whose victory came from God. Its androgynous, erotic details add ambiguity tied to Florentine ideas of male beauty."],q:"Donatello David bronze"},
+{n:70,t:"Palazzo Rucellai",a:"Leon Battista Alberti (architect)",p:"eren",d:"c. 1450 CE",m:"Stone, masonry",pl:"Florence, Italy",u:"alberti-palazzo-rucellai/",see:"A three-story stone facade: a flat grid of pilasters on each level, rusticated blocks, paired arched windows, a heavy cornice, a bench along the base.",h:"The Colosseum’s orders applied to a merchant family’s home.",k:["Built for Giovanni Rucellai of a wealthy family of wool manufacturers. Alberti was a humanist who wrote the treatise On Architecture.","Pilasters rise from Tuscan to Ionic to Corinthian, the same progression as the Colosseum. They are ornament; they do not hold up the building.","Lighter, more delicate and more geometric than the heavy rusticated Medici palace nearby. The family’s sail device runs between floors.","Never finished. Public benches wrap the base; a nearby loggia may have been built for a 1461 Rucellai–Medici wedding."],q:"Palazzo Rucellai"},
+{n:71,t:"Madonna and Child with Two Angels",a:"Fra Filippo Lippi",p:"eren",d:"c. 1465 CE",m:"Tempera on wood",pl:"Florence, Italy",u:"lippi-madonna-and-child-with-two-angels/",see:"A young woman with translucent fabric in her hair prays beside a window; two angels lift a chubby baby; one angel grins out at you. A landscape behind.",h:"Mary looks like a real Florentine woman, and an angel grins at you.",k:["Mary appears as a real, earthly Florentine woman rather than a remote holy figure.","The halo has shrunk to a thin circle you can barely see.","The angels look like playful children; one turns and smiles at the viewer. The window frame plays with the boundary between painted and real space.","The landscape uses atmospheric perspective. Lippi was a monk and the teacher of Botticelli; the decorative lines of veil and curls foreshadow his student."],q:"Filippo Lippi Madonna and Child with Two Angels"},
+{n:72,t:"Birth of Venus",a:"Sandro Botticelli",p:"eren",d:"c. 1484–1486 CE",m:"Tempera on canvas",pl:"Florence, Italy",u:"sandro-botticelli-the-birth-of-venus/",see:"A nude goddess with long golden hair on a scallop shell, blown ashore by winged wind gods, a woman waiting with a flowered cloak.",h:"A nearly life-size pagan goddess who stays a goddess.",k:["Perhaps one of the first nearly life-size female nudes that is fully mythological; unlike antique nudes reworked as Christian figures, Venus stays Venus.","Zephyr, the west wind, blows her ashore; an attendant waits to wrap her. Her gesture reads as modesty, not the shame of Eve.","Pattern in the flowers, shell and waves makes the picture feel flat despite its deep space; the figures seem weightless.","Smarthistory’s video says the patron is unknown; other Smarthistory essays link it to the Medici. Venus was associated with ideas about divine love in Neoplatonic philosophy."],q:"Botticelli Birth of Venus"},
+{n:73,t:"Last Supper",a:"Leonardo da Vinci",p:"hren",d:"c. 1494–1498 CE",m:"Oil and tempera",pl:"Santa Maria delle Grazie, Milan, Italy",u:"leonardo-last-supper/",see:"A long table across a room, Christ at the center framed by a window, apostles reacting in groups of three; the painting is visibly flaking.",h:"“One of you will betray me”: calm Christ at the center of human chaos.",k:["Painted in the monks’ refectory of Santa Maria delle Grazie, Milan, commissioned by Ludovico Sforza, Duke of Milan.","Perspective lines draw the eye to Christ; the window suggests a halo; his body forms an equilateral triangle.","The apostles react in four groups of three. Judas sits on the same side as the others, his face in shadow, clutching a purse of silver. Two moments combine: the betrayal and the first Eucharist.","Leonardo used oil and tempera on dry plaster instead of true fresco, so it began deteriorating soon after 1498. Only about 42.5% of the surface is original."],q:"Leonardo Last Supper"},
+{n:74,t:"Adam and Eve",a:"Albrecht Dürer",p:"nren",d:"1504 CE",m:"Engraving",pl:"Germany",u:"durer-adam-and-eve/",see:"A black-and-white print: an ideal nude man and woman in a dark forest, a serpent, a calm cat beside a mouse, a parrot, a goat on a distant cliff, a sign hanging from a branch.",h:"Italian ideal bodies in a dark German forest, printed for the world.",k:["Trips to Venice shaped Dürer’s ideals: the figures follow classical, Vitruvian proportions and echo Greek statues of Apollo and Venus.","The elk, ox, rabbit and cat stand for the four humors; only Adam and Eve are in perfect balance before the Fall. The cat does not yet chase the mouse.","The parrot links Eve to the Virgin Mary (Eva–Ave); the goat on its mountain perch refers to the scapegoat. The forest is distinctly German.","A sign gives Dürer’s name in Latin as a citizen of Nuremberg. Engraving made his work reproducible, bringing classical ideas to people who never went to Italy."],q:"Durer Adam and Eve engraving"},
+{n:75,t:"Sistine Chapel ceiling and altar wall frescoes",a:"Michelangelo",p:"hren",d:"Ceiling c. 1508–1512 CE; altar wall c. 1536–1541 CE",m:"Fresco",pl:"Vatican City, Italy",u:"michelangelo-ceiling-of-the-sistine-chapel/",u2:"michelangelo-last-judgment/",see:"A ceiling of painted architecture framing Genesis scenes, muscular nudes and seated prophets and sibyls; an altar wall swirling with hundreds of bodies around Christ the judge.",h:"Ceiling: Genesis, noble and optimistic. Altar wall: the end of time, dark and urgent.",k:["Ceiling for Pope Julius II: nine stories from Genesis, such as the Creation of Adam, with the scenes of Noah near the entrance (the CED image shows The Flood). These Old Testament scenes lay the foundation for Christ.","Male nudes (ignudi) sit on the painted architecture; prophets and sibyls surround the scenes (the CED image shows the Delphic Sibyl). The bulky, muscular figures were inspired by the ancient Laocoön; Michelangelo had resisted the job, saying painting was not his art.","Altar wall Last Judgment for Pope Paul III, painted during a church crisis after the Sack of Rome and the Reformation. Michelangelo’s own face is on the flayed skin held by Saint Bartholomew.","Smarthistory contrasts the elegant, noble ceiling figures with the darker vision of the altar wall, with the blessed on Christ’s right and the damned on his left. Its nudity was criticized as shocking."],q:"Sistine Chapel ceiling"},
+{n:76,t:"School of Athens",a:"Raphael",p:"hren",d:"1509–1511 CE",m:"Fresco",pl:"Vatican City, Italy",u:"raphael-school-of-athens/",see:"Ancient philosophers gathered under huge coffered arches; two men at the center, one pointing up, one gesturing outward; a man leaning on a block in the foreground.",h:"Philosophy’s greatest minds in a papal library, painted while Michelangelo worked next door.",k:["In the Stanza della Segnatura, once a library in the papal apartments. It represents Philosophy and faces the Disputà, which represents Theology.","Plato, older and holding his Timaeus, points upward to the theoretical; Aristotle holds his Ethics. Aristotle’s hand is a famous example of foreshortening.","The architecture is Bramantean and ancient Roman, with coffered barrel vaults and pilasters.","Raphael was looking at Michelangelo’s Sistine ceiling a few doors away: Heraclitus has Michelangelo’s features and the pose of the Sistine prophets."],q:"Raphael School of Athens"},
+{n:77,t:"Isenheim Altarpiece",a:"Matthias Grünewald",p:"nren",d:"c. 1512–1516 CE",m:"Oil on wood",pl:"Isenheim, Alsace",u:"grunewald-isenheim-altarpiece/",see:"A dark Crucifixion with a greenish Christ covered in sores, hands twisted, Mary swooning; when opened, scenes of the Annunciation, the Virgin and Child with musical angels, and the Resurrection.",h:"A hospital altarpiece: Christ’s skin shows the patients’ disease.",k:["The central object of devotion in a hospital run by the Antonine brothers, who cared for patients with ergotism (Saint Anthony’s Fire).","Closed: Christ’s body covered in livid spots gave sick viewers a point of identification. Saints Sebastian and Anthony flank him; the Virgin swoons into Saint John’s arms; John the Baptist gestures toward Christ.","Opened (on feast days): the Annunciation, the Virgin and Child with musical angels, and the Resurrection, a promise of hope after suffering. A further opening shows demons in the Temptation of Saint Anthony.","A movable, multi-position box. Grünewald’s distorted, visionary painting contrasts with Nicolas of Hagenau’s orderly carved center."],q:"Isenheim Altarpiece"},
+{n:78,t:"Entombment of Christ",a:"Jacopo da Pontormo",p:"man",d:"1525–1528 CE",m:"Oil on wood",pl:"Santa Felicita, Florence, Italy",u:"jacopo-pontormo-entombment-or-deposition-from-the-cross/",see:"A crowd of figures in bright pinks and blues circles a pale, limp Christ; only one cloud and a bit of ground; no cross or ladder.",h:"Weightless, dancing figures, and nobody agrees what moment it shows.",k:["The altarpiece of the Capponi family’s small burial chapel in Santa Felicita, Florence.","Breaks Renaissance rules: no linear or atmospheric perspective, and bodies that seem weightless; Christ’s heavy body is carried with no effort.","Exaggerated, elongated anatomy gives a dance-like elegance that marks Mannerism. A circle of figures replaces the Renaissance pyramid.","Its subject is debated: Lamentation, Deposition, lowering into the tomb, or placing Christ on the altar. Painted amid Reformation unrest and the Medici consolidation of power in Florence."],q:"Pontormo Entombment Santa Felicita"},
+{n:79,t:"Allegory of Law and Grace",a:"Lucas Cranach the Elder",p:"ref",d:"c. 1530 CE",m:"Woodcut and letterpress",pl:"Germany",u:"law-gospel-woodcut/",u2:"cranach-law-and-gospel-law-and-grace/",see:"A print split by a tree, barren on the left, leafy on the right; on the left a man is driven toward hell by a skeleton and a demon; on the right he is shown the crucified Christ. Text in columns underneath.",h:"The single most influential image of the Lutheran Reformation.",k:["Cranach made the design in consultation with Martin Luther; mass-produced and widely circulated, the print was one of the most important images of the Reformation.","The tree trunk cuts the sheet into equal halves: barren on the Law side, green and living on the Gospel side.","Law: Moses points to the tablets, Adam and Eve fall, and a skeleton and demon drive the man toward hell. Gospel: John the Baptist points him to the crucified Christ; the risen Christ stands above the empty tomb.","It teaches Luther’s view that salvation comes through faith and God’s grace, not good works. Luther allowed religious images that taught correct doctrine."],q:"Cranach Law and Grace"},
+{n:80,t:"Venus of Urbino",a:"Titian",p:"ven",d:"c. 1538 CE",m:"Oil on canvas",pl:"Venice, Italy",u:"titian-venus-of-urbino/",see:"A reclining nude woman holding roses gazes at the viewer; a small dog sleeps at her feet; two attendants search chests in the room behind.",h:"Goddess, bride or courtesan? Nobody agrees.",k:["Patron: Guidobaldo II della Rovere; it hung privately and may commemorate his 1534 wedding.","Based on Giorgione’s Sleeping Venus, but awake and gazing straight at us.","Marriage symbols: the sleeping dog (fidelity), roses (constant love), myrtle in the window, attendants at the cassoni (chests). Her identity is still debated.","Translucent oil glazes and soft modeling make the flesh glow; Titian was celebrated for his color. It helped make the reclining nude its own subject and later inspired Manet’s Olympia."],q:"Titian Venus of Urbino"},
+{n:85,t:"Calling of Saint Matthew",a:"Caravaggio",p:"bar",d:"c. 1597–1601 CE",m:"Oil on canvas",pl:"Contarelli Chapel, San Luigi dei Francesi, Rome",u:"caravaggio-calling-of-st-matthew/",see:"A dark room where men in contemporary clothes sit at a table with money; from the right, Christ, mostly hidden behind Peter, points as a beam of light cuts across the wall.",h:"A beam of light in a tax collector’s tavern.",k:["The instant of Matthew’s spiritual awakening, just before he becomes an apostle. Matthew, a tax collector, points to himself.","Ordinary Romans in modern dress in a tavern, painted from live models: revolutionary at the time and part of the Counter-Reformation debate on the role of images.","Tenebrism: strong light from an unseen source cuts through shadow and guides us to Matthew.","Christ’s reaching hand is derived from Adam’s hand in Michelangelo’s Creation of Adam: Christ as the second Adam bringing salvation. Christ stands behind Peter, who hides all but his head and arm."],q:"Caravaggio Calling of Saint Matthew"},
+{n:89,t:"Ecstasy of Saint Teresa",a:"Gian Lorenzo Bernini",p:"bar",d:"c. 1647–1652 CE",m:"Marble (sculpture); stucco and gilt bronze (chapel)",pl:"Cornaro Chapel, Santa Maria della Vittoria, Rome",u:"bernini-ecstasy-of-st-teresa/",see:"A swooning marble nun on a cloud, an angel holding a golden spear above her, golden rays behind; on the side walls, carved men in theater boxes.",h:"Bernini builds a theater for a spiritual experience.",k:["Teresa, canonized in 1622, described an angel plunging a golden spear with a point of fire into her heart, causing both pain and sweetness.","Members of the Cornaro family appear in box-like reliefs, like an audience at a theater, building viewer involvement into the chapel.","A hidden window behind the pediment lights the group and the golden rays; above, the Holy Spirit appears as a dove. Sculpture, architecture, painting and light form one installation.","Marble is carved as heavy cloth, feathered wings and a floating cloud. In the Counter-Reformation, the lavish setting asserts a direct, emotional link between believers and the divine."],q:"Bernini Ecstasy of Saint Teresa"}
+];
+const V=[
+["Aniconic","Style and concept","Avoiding images of people and animals, so that meaning is carried by geometric pattern, plant ornament and script.",[56,65]],
+["Classicism","Style and concept","Using the forms and ideals of ancient Greek and Roman art: columns and orders, symmetry, harmonious proportion and idealized bodies.",[67,70,76,69,72]],
+["Humanism","Style and concept","A Renaissance movement that revived ancient Greek and Roman texts and stressed human reason, learning and potential alongside Christian faith.",[76,72,69,67]],
+["Atmospheric perspective","Style and concept","Creating depth by painting distant things paler, bluer, softer and less detailed, the way air affects what we see.",[71,73]],
+["Linear perspective","Style and concept","A mathematical system in which parallel lines (orthogonals) meet at a vanishing point on the horizon line, creating depth on a flat surface.",[73,76,63]],
+["Sfumato","Medium and technique","A painting technique of soft, smoky transitions between tones and colors, with no sharp outlines, built up in thin, translucent layers.",[73]],
+["Foreshortening","Style and concept","Shortening a form that points toward or away from the viewer, so it seems to project out of or recede into the picture.",[75,78]],
+["Tenebrism","Style and concept","An extreme use of light and dark in painting: most of the scene sinks into deep shadow while a few figures are lit as if by a spotlight.",[85]],
+["Reliquary","Object and format","A container for the physical remains or belongings of a saint, often made of precious metals and gems.",[58,60]],
+["Gothic","Style and concept","The style of later medieval Europe, about 1140 to the 1400s, known for pointed arches, rib vaults, flying buttresses and walls of stained glass.",[60,61,62]],
+["Iconography","Style and concept","The symbols and subject matter in a work of art, and the study of what they mean.",[66,68,79]],
+["Fresco","Medium and technique","Painting on wet lime plaster so the pigment binds into the wall as it dries; artists plaster and paint one day’s section (giornata) at a time.",[48,63,75,76]],
+["Mosaic","Medium and technique","An image made of small pieces (tesserae) of stone or glass set in plaster; gold glass tesserae shimmer in candlelight.",[51,52]],
+["Veneer","Medium and technique","A thin decorative facing, such as marble slabs or mosaic, applied over a plainer structural core like brick.",[52,51]],
+["Illuminated manuscript","Object and format","A handwritten book decorated with painted images and ornament, often with gold or silver.",[50,55,61,64]],
+["Catacomb","Architecture","An underground network of burial tunnels, with niches cut into the walls for bodies and small rooms for families.",[48]],
+["Fibulae","Object and format","Brooches used to fasten garments, worn as portable signs of wealth and status.",[53]],
+["Pyxis","Object and format","A small cylindrical box with a lid, used for precious contents such as perfume or cosmetics.",[57]],
+["Mosque","Architecture","A Muslim place of communal prayer, with a qibla wall facing Mecca, a mihrab niche, and often minarets and a large prayer hall.",[56,52]],
+["Cathedral","Architecture","The main church of a diocese, where a bishop has his official seat.",[60]],
+["Bibles moralisées","Object and format","Luxury French royal manuscripts that pair scenes from scripture with moral or allegorical lessons, set in roundels like stained glass.",[61]],
+["Haggadah","Object and format","The Jewish text read at the Passover Seder, retelling the Exodus from Egypt.",[64]],
+["Triptych","Object and format","A painting made of three panels, usually with two hinged wings that fold over a central panel.",[66]],
+["Altarpiece","Object and format","A painted or carved work placed on or behind the table where Mass is celebrated.",[66,77]],
+["Self-portrait","Object and format","An image of the artist made by the artist, often working from a mirror.",[]],
+["Folio","Object and format","A single leaf of a manuscript; the front is the recto (r) and the back is the verso (v).",[64,50,55]],
+["Cross-carpet page","Object and format","A full manuscript page of dense interlaced ornament organized around a cross, like a woven rug.",[55]],
+["Incipit page","Object and format","The opening page of a text, dominated by huge, ornamented first letters.",[55]],
+["Tympanum","Architecture","The semicircular space above a church doorway and its lintel, often filled with sculpture.",[58,60]],
+["Impost block","Architecture","A block set between the capital of a column and the arch it supports, spreading the weight of the arch onto the column.",[51,52]],
+["Palazzo","Architecture","Italian for palace: a large, grand city residence built for a wealthy or noble family.",[70]],
+["Rusticated","Architecture","Describes masonry with rough-faced blocks or deeply cut joints, which makes a wall look heavy and strong. The technique is called rustication.",[70]],
+["Pilaster","Architecture","A flat, rectangular version of a column attached to a wall, usually decorative rather than structural, with a base and capital.",[67,70]],
+["Orant","Subject and iconography","A figure praying with both arms raised and palms outward.",[48]],
+["Good Shepherd","Subject and iconography","A young herdsman carrying a lamb on his shoulders, standing for Christ caring for his followers.",[48]],
+["Theotokos","Subject and iconography","Greek for “God-bearer”: the Byzantine title for the Virgin Mary as mother of God.",[54,71]],
+["Last Judgment","Subject and iconography","The end of time, when Christ decides the fate of all souls: the saved rise to heaven on his right and the damned fall to hell on his left.",[58,63,75]],
+["Pietà","Subject and iconography","An image of the Virgin Mary holding and mourning the dead Christ across her lap.",[62]],
+["Lamentation","Subject and iconography","Christ’s followers mourning over his body after the Crucifixion.",[63]],
+["Annunciation","Subject and iconography","The angel Gabriel tells the Virgin Mary that she will bear the Son of God.",[66,77]],
+["Sibyl","Subject and iconography","A female prophet of the ancient world; Christians believed some foretold the coming of Christ.",[75]]
+];
+const X=[
+["Spolia","Pieces of older buildings or objects, such as columns, reused in new works.",[49,56,58]],
+["Pendentive","A curved triangle of masonry that lets a round dome sit on a square base.",[52,67]],
+["Hypostyle hall","A hall whose roof is held up by many rows of columns.",[56]],
+["Horseshoe arch","An arch that curves inward at its base; common in Visigothic architecture before the Great Mosque of Córdoba.",[56]],
+["Muqarnas","Honeycomb-like vaulting made of many small niches stacked in tiers.",[65]],
+["Ambulatory and radiating chapels","A walkway around a central space or apse, with small chapels projecting outward for shrines.",[51,58]],
+["Rib vault and flying buttress","Gothic structural parts: stone ribs channel the vault’s weight to piers; external arches brace the walls against outward thrust.",[60]],
+["Clerestory","A row of windows high in the nave wall, above the aisle roofs.",[49]],
+["Encaustic","Painting with pigment mixed into hot wax.",[54]],
+["Continuous narrative","Telling a story across a sequence of scenes, or showing more than one moment in one image.",[50,59]],
+["Christus patiens","The suffering Christ, shown in pain as a human; it replaced the triumphant Christ (Christus triumphans) in late medieval art.",[62]],
+["Contrapposto","A natural stance with weight on one leg, so hips and shoulders tilt in opposite directions.",[69]],
+["Neoplatonism","A Renaissance philosophy that linked earthly beauty with divine love and truth.",[72]],
+["Chiaroscuro","Modeling with gradual shifts from light to dark to create the illusion of volume.",[80]],
+["Counter-Reformation","The Catholic Church’s response to the Protestant Reformation, including new attention to how religious images should move believers.",[85,89]],
+["Colophon","A statement about how and why a manuscript was made; the Bible moralisée dedication page works like one, without words.",[61]]
+];
+const DAYS=[
+{t:"Day 1",d:"Early Christian, Byzantine and early medieval",p:["ec","byz","mig"]},
+{t:"Day 2",d:"Islamic Spain, Romanesque and Gothic",p:["isl","rom","got"]},
+{t:"Day 3",d:"Late medieval and Northern Renaissance",p:["lmed","nren"]},
+{t:"Day 4",d:"Early and High Italian Renaissance, Venice",p:["eren","hren","ven"]},
+{t:"Day 5",d:"Mannerism, Reformation and Baroque, then the full practice test",p:["man","ref","bar"]}
+];
+const PAIRS=[
+[[51,52],"Both are sixth-century Byzantine churches built under Justinian. San Vitale is an octagon in Ravenna with the Justinian and Theodora mosaics; Hagia Sophia is the colossal dome on pendentives in Constantinople, later given four pencil minarets."],
+[[66,68],"Both are Flemish oil paintings full of symbols in domestic rooms. Merode is a three-panel Annunciation by Campin’s workshop; Arnolfini is one panel, a portrait of a couple with a mirror, by van Eyck."],
+[[72,80],"Botticelli’s Venus stands on a shell in tempera, Florentine and linear. Titian’s Venus reclines indoors in oil, Venetian and glowing with color, with a sleeping dog."],
+[[62,63],"Both mourn the dead Christ. Röttgen is a painted wooden sculpture with gaping wounds; Giotto’s Lamentation is a fresco crowd of solid mourners below a rocky hill."],
+[[67,70],"Both are Florentine and classical. Pazzi is Brunelleschi’s chapel interior: gray-green pilasters on white walls. Rucellai is Alberti’s palace facade: Tuscan, Ionic and Corinthian pilasters stacked like the Colosseum."],
+[[58,60],"Both have tympanum sculpture and famous relics. Sainte-Foy is Romanesque: barrel vaults and a gold reliquary. Chartres is Gothic: pointed arches, flying buttresses, blue stained glass."],
+[[50,55,61,64],"The four manuscripts. Purple pages and silver text: Vienna Genesis. Knotwork and a cross: Lindisfarne. A queen, a young king and roundels: Bibles moralisées. Small Passover scenes on gold: Golden Haggadah."],
+[[75,76],"Both are Vatican frescoes for Julius II painted at the same time. Michelangelo’s ceiling shows Genesis with muscular figures; Raphael’s wall shows Greek philosophers under classical arches."],
+[[85,89],"Both are Roman Baroque and dramatize light from a hidden source. Caravaggio paints a beam in a dark tavern; Bernini lights golden rays with a hidden window."]
+];
+const MCQ=[
+{w:48,q:"According to Smarthistory, which statement best describes the Christians who used the Catacomb of Priscilla?",o:["They buried their dead there in ordinary tombs known to the community; it was not a hiding place.", "They hid there to worship in secret during periods of Roman persecution.", "They built it as a monastery for monks living underground.", "They used it as a public church after Constantine’s conversion."],x:"Smarthistory stresses that the catacombs were burial places, not secret worship spaces. The complex began on the property of a woman named Priscilla."},
+{w:48,q:"The Good Shepherd and orant frescoes in the Catacomb of Priscilla share which central theme?",o:["Salvation and the afterlife", "Celebration of the Roman emperor and his victories in battle", "Scenes from daily life in Rome", "The founding of the city of Rome"],x:"The catacomb’s imagery centers on salvation: Christ as the shepherd caring for his flock, and a figure praying with eyes turned toward heaven."},
+{w:49,q:"Santa Sabina’s long nave, side aisles, apse and clerestory windows derive from which earlier building type?",o:["The Roman basilica, a civic hall used for law courts","The Greek temple, a cella surrounded by columns","The Roman amphitheater, an oval arena of arches","The hypostyle hall, a prayer space filled with columns"],x:"Early Christians adapted the Roman basilica; its long axis leads to the altar in the apse."},
+{w:50,q:"The Vienna Genesis was written in silver ink on purple vellum. What do these materials most likely indicate?",o:["An elite patron, since purple meant royalty and empire", "A monastic library, since monks dyed pages purple to protect them from light", "A shortage of plain parchment in the eastern empire", "A Jewish patron, since purple was the color of Torah scrolls"],x:"Smarthistory notes the parchment was dyed purple, the color associated with royalty and empire."},
+{w:51,q:"In the Justinian panel at San Vitale, the emperor holds the bowl for the bread among clergy and soldiers. Smarthistory reads the panel as",o:["asserting Justinian’s authority in a city he never visited", "recording a ceremony that Justinian attended in person when he visited Ravenna", "celebrating the Ostrogothic kings who began the church", "showing the emperor as a humble monk with no political role"],x:"Justinian and Theodora never came to Ravenna. The mosaic asserts imperial authority there, and may even hint at tension between emperor and bishop."},
+{w:52,q:"Which architectural solution allows Hagia Sophia’s dome to appear to float above the interior?",o:["Pendentives and 40 windows at the dome’s base", "Flying buttresses that brace the dome from the outside of the walls", "A hypostyle forest of columns that carries the dome", "Pointed rib vaults that channel weight to piers"],x:"Pendentives put a round dome on a square base; the windows at its base make it seem suspended from heaven. Flying buttresses and rib vaults are Gothic."},
+{w:52,q:"Which statement best describes how Hagia Sophia’s function changed after it was built?",o:["Church, then a mosque after the Ottoman conquest of 1453, then a secular museum in 1934", "Mosque at first, later converted into a Byzantine cathedral by Justinian", "Imperial palace at first, later converted into a church", "Church throughout, though Ottoman sultans added four minarets"],x:"After the conquest the Ottomans made it a mosque and added slender pencil minarets; it was secularized as a museum in 1934."},
+{w:54,q:"Smarthistory describes a “hierarchy of bodies” in the icon of the Virgin (Theotokos) and Child between Saints Theodore and George. Which best describes it?",o:["Saints grounded, Virgin elevated, angels ethereal", "The angels are the most solid figures and the Virgin the most abstract", "All figures are painted in exactly the same flat style", "The saints are larger than the Virgin to show their military rank"],x:"The figures are ranked by closeness to the ground, moving the eye from earth up to the hand of God."},
+{w:54,q:"In the Theotokos icon, the two angels look upward toward",o:["the hand of God and its light", "the dome of Hagia Sophia, painted above the frame of the panel", "the soldier saints at the bottom of the panel", "a crucifix held by the Christ child"],x:"The composition leads the viewer upward and inward, from the saints through the Virgin and angels to the hand of God."},
+{w:53,q:"Smarthistory’s video on the Merovingian looped fibulae points out that the red inlay many people assume is garnet is actually",o:["enamel made from ground glass", "painted wood covered with a thin coat of red lacquer", "red coral from the Mediterranean", "rubies traded from India"],x:"The video uses this to show how fragile and easily misread historical knowledge can be. The CED medium line still lists garnets."},
+{w:53,q:"The bird heads on the Merovingian fibulae are identified as eagles. Why is that significant?",o:["It was a Roman symbol that the Merovingians took up as Roman authority declined", "Eagles were the sacred animal of the Umayyad rulers of Islamic Spain", "The eagle was the symbol of Saint Luke in Gospel books", "Eagles show that the fibulae were made in Constantinople"],x:"As Roman authority declined, the Merovingians rose, converted to Christianity and took up Roman symbols such as the eagle."},
+{w:55,q:"The dense ornament of the Lindisfarne Gospels’ cross-carpet page most directly recalls",o:["Anglo-Saxon metalwork such as Sutton Hoo", "Byzantine gold-ground mosaics like those at San Vitale", "Roman catacomb wall painting", "Islamic calligraphy from Córdoba"],x:"Smarthistory’s curator notes that the carpet pages bring metalwork such as Sutton Hoo to mind; the book blends Irish, Roman and Anglo-Saxon traditions."},
+{w:56,q:"The columns in the prayer hall of the Great Mosque of Córdoba were recycled from ancient Roman buildings. This practice is called",o:["spolia","contrapposto","rustication","sfumato"],x:"Reusing older materials, or spolia, shows how the mosque adapted local traditions."},
+{w:56,q:"Which sequence correctly describes the history of the site of the Great Mosque of Córdoba?",o:["Roman temple, then Visigothic church, then mosque, then a Christian church once again", "Mosque, then Roman temple, then Visigothic church, then museum", "Visigothic palace, then mosque, then Ottoman mosque", "Byzantine monastery, then mosque, then museum"],x:"Smarthistory emphasizes the site’s layered religious uses. It has served as a cathedral since 1236."},
+{w:57,q:"The falcons and other royal imagery on the Pyxis of al-Mughira are best understood as",o:["claims of Umayyad legitimacy over the Abbasids", "illustrations of a Bible story made for a Christian bishop’s patron", "decorations with no meaning beyond beauty", "images of the Prophet copied from a Qur’an"],x:"Smarthistory reads royal symbols such as falcons as claims to Umayyad legitimacy. The box was a gift to the caliph’s eighteen-year-old son."},
+{w:65,q:"The muqarnas dome in the Alhambra’s Hall of the Two Sisters is best described as",o:["stacked honeycomb niches linked to “rotating heavens”", "a pendentive system copied directly from the dome of Hagia Sophia", "a ribbed Gothic vault that opens the walls to stained glass", "a coffered dome with an oculus like the Pantheon’s"],x:"Muqarnas are stacked honeycomb-like niches; scholars connect the dome to wall poetry about the rotating heavens."},
+{w:65,q:"Which statement about the Alhambra is supported by Smarthistory?",o:["Plain fortress walls outside hide richly decorated interiors where flowing water is central", "It was built by the Umayyad caliph Abd al-Rahman I as his main mosque", "Its walls are covered in figural mosaics of the Nasrid sultans", "The Catholic monarchs destroyed most of it after 1492"],x:"The Nasrids, the last Muslim rulers in Spain, built a walled city within a city. The Catholic monarchs left it largely intact."},
+{w:58,q:"How did the plan of the Church of Sainte-Foy serve its pilgrims?",o:["Its cruciform plan helped control crowds, with radiating chapels where pilgrims visited shrines", "It placed the relic in a crypt that pilgrims were forbidden to enter at all", "Its central dome on pendentives created one open space for crowds", "It used a hypostyle hall of columns so crowds could pray in rows"],x:"Smarthistory notes the plan shaped pilgrims’ movement, though the design’s intent and effectiveness are debated."},
+{w:58,q:"In the Last Judgment tympanum at Conques, Christ points up to the saved and down to the damned. What was the primary purpose of this sculpture?",o:["To warn the faithful about sin", "To record the abbey’s victory in a local war against a neighboring town", "To honor the donors who paid for the church", "To demonstrate the use of linear perspective"],x:"Over the entrance, the tympanum confronted pilgrims and clergy with the consequences of sin."},
+{w:59,q:"Which statement about the Bayeux Tapestry is accurate?",o:["It is embroidered, and favors the Normans.", "It is woven, and decorated an imperial palace in Constantinople.", "It is embroidered, and tells the Exodus story for use at Passover.", "It is woven, and records a peace treaty between England and Normandy."],x:"It is embroidered on linen, almost 230 feet long, and likely commissioned by Bishop Odo, William’s half-brother."},
+{w:60,q:"What survived the fire of 1194 at Chartres Cathedral?",o:["The west front and the tunic believed to have been worn by the Virgin Mary, a famous relic", "The entire nave and every one of its stained-glass windows", "The Romanesque crypt and the reliquary of Saint Foy", "Nothing; the cathedral was rebuilt from the ground up"],x:"Most of the church burned, but the west front and the tunic, which made Chartres a pilgrimage destination, survived."},
+{w:60,q:"Flying buttresses at Chartres allowed builders to",o:["open the walls for large stained-glass windows","raise a central dome without using pendentives","replace stone with timber throughout the nave","widen the nave into a hypostyle prayer hall"],x:"External buttressing counters the outward thrust of the vaults, so walls can be opened up for light, an image of heaven on earth."},
+{w:61,q:"The dedication page of the Bible moralisée shows Blanche of Castile and the young Louis IX above, and a cleric and craftsman below. This suggests that",o:["a royal patron commissioned the book to train a young king","the craftsman’s skill was valued more than royal rank","the book was a Jewish liturgical text made for the court","the manuscript was a diplomatic gift for a Byzantine emperor"],x:"Blanche, as regent, probably commissioned it to prepare Louis to rule with biblical knowledge and moral power."},
+{w:62,q:"The Röttgen Pietà reflects a late medieval shift from Christus triumphans to Christus patiens. What does that shift mean?",o:["Christ suffers as a human, to stir empathy", "Christ is shown triumphant, crowned and untouched by any pain", "Christ is shown as a classical hero in contrapposto", "Christ is replaced by geometric symbols"],x:"Mystics and devotional writers drove the change; the vivid wounds aim to make viewers feel present at the Passion."},
+{w:63,q:"Giotto’s Lamentation in the Arena Chapel points toward the Renaissance mainly because",o:["its mourners have weight and gravity and occupy real space, two even seen from behind", "its figures stand frontally against a flat, patterned gold ground", "it avoids human figures in favor of geometric pattern", "it was painted in oil glazes on hinged wooden panels"],x:"Smarthistory stresses the figures’ gravity and weight and the individual ways they grieve."},
+{w:64,q:"Smarthistory notes that the Golden Haggadah closely resembles Christian manuscripts such as the Bible of Saint Louis. What does this show?",o:["Artists in Spain shared styles across faiths", "Jewish law required that Haggadot copy the style of Christian Bibles", "The book was made in Paris for the French king", "The manuscript was painted centuries later"],x:"So similar is the style that whether its artists were Jewish is debated; Miriam’s timbrel even bears an Islamic motif."},
+{w:66,q:"In the Annunciation Triptych (Merode Altarpiece), Joseph builds mousetraps. Smarthistory connects this to",o:["Augustine: the cross as the devil’s mousetrap", "the owners’ business selling household goods in the town shown outside", "a punning emblem of the Medici banking family", "a sign the altarpiece was made for a hospital"],x:"Ordinary objects carry theological meaning, such as the shiny pot for Mary’s purity."},
+{w:66,q:"Which feature of the Merode Altarpiece best shows change within the tradition of religious altarpieces?",o:["A contemporary home as the setting", "Three painted panels joined together by hinges", "The Annunciation as its subject", "Its use for private prayer"],x:"Format, subject and devotional use are continuities; the contemporary Flemish home is the change."},
+{w:68,q:"Which detail in The Arnolfini Portrait best supports the idea that it records a witnessed event?",o:["The mirror’s figures and the signature", "The oranges placed on the chest and on the windowsill", "The fur-lined robes and imported carpet", "The little dog at the couple’s feet"],x:"The reflected figures and the artist’s signature suggest witnessing; Smarthistory presents several competing interpretations."},
+{w:69,q:"Donatello’s bronze David stood in the Medici palace courtyard. Its meaning there is best described as",o:["a symbol of the Florentine Republic and its resistance to tyranny, which the Medici claimed", "a memorial to a Medici son who had died in battle defending Florence", "a reliquary displaying relics associated with King David", "a devotional image for the family’s private chapel"],x:"The Medici used David to present themselves as defenders of Florentine liberty."},
+{w:70,q:"Which work applies the Colosseum’s progression of orders (Tuscan, Ionic, Corinthian) to the facade of a private home?",o:["Palazzo Rucellai", "Pazzi Chapel", "Santa Sabina", "San Vitale, Ravenna"],x:"Alberti’s pilasters are ornament; they do not hold up the building."},
+{w:67,q:"The gray-green pietra serena against white walls in the Pazzi Chapel primarily expresses",o:["geometry as a sign of divine order", "the chaos and terror of the Last Judgment, painted across every wall", "an Islamic avoidance of all figural imagery", "Gothic verticality and walls dissolved in light"],x:"Smarthistory ties the chapel’s geometry to humanist ideas and to the mathematical order of creation."},
+{w:71,q:"In Fra Filippo Lippi’s Madonna and Child with Two Angels, Mary looks like a real Florentine woman and an angel smiles out at the viewer. These choices",o:["make sacred figures human and approachable","imitate the frontal style of Byzantine icons","express Protestant objections to religious images","demonstrate the spotlight effect of tenebrism"],x:"Even the halo has shrunk to a barely visible circle."},
+{w:72,q:"Smarthistory notes that, unlike ancient nudes reworked as Christian figures, Botticelli’s Venus",o:["stays a fully mythological goddess","is turned into the Virgin Mary","is shown as Eve before the Fall","is painted as a portrait of a Medici bride"],x:"It may be one of the first nearly life-size, fully mythological female nudes; Venus was also tied to Neoplatonic ideas about divine love."},
+{w:73,q:"Why did Leonardo’s Last Supper begin to deteriorate soon after completion?",o:["He painted in oil and tempera on dry plaster, not true fresco.","He painted on canvas exposed to the damp refectory air.","Iconoclasts scraped the apostles’ faces soon after it was done.","Monks covered it with whitewash when its subject became controversial."],x:"True fresco binds pigment into wet plaster; Leonardo’s method sat on the surface. Only about 42.5% of the surface is original."},
+{w:73,q:"In Leonardo’s Last Supper, the perspective lines lead to Christ and a window frames him. This makes Christ",o:["the calm center of the composition", "smaller and humbler than the apostles around him", "part of an ambiguous, Mannerist space", "the target of a tenebrist spotlight"],x:"Christ also forms an equilateral triangle amid the apostles’ emotional reactions."},
+{w:74,q:"In Dürer’s Adam and Eve, the cat, rabbit, elk and ox represent",o:["the four humors, balanced before the Fall", "the four Evangelists who wrote the Gospels of the New Testament", "the four seasons of the year", "the four rivers of paradise"],x:"Only Adam and Eve are in perfect balance before the Fall; the cat does not yet chase the mouse."},
+{w:77,q:"Christ’s sore-covered body in the closed Isenheim Altarpiece is best explained by",o:["its audience of patients with ergotism", "a Protestant rejection of idealized religious images in churches", "the influence of Venetian color and soft modeling", "a Byzantine rule that Christ be shown in pain"],x:"The Antonine brothers’ patients could identify with Christ’s suffering; the opened wings promise resurrection."},
+{w:75,q:"How does Smarthistory contrast Michelangelo’s Last Judgment with his earlier Sistine ceiling?",o:["Elegant, noble figures on the ceiling; a darker and more pessimistic vision on the altar wall", "The ceiling is crowded and chaotic; the altar wall is calm, balanced and serene", "Both use flat, frontal figures on gold", "The altar wall shows Genesis; the ceiling shows the end of time"],x:"Paul III commissioned the altar wall during a church crisis after the Sack of Rome and the Reformation."},
+{w:76,q:"In Raphael’s School of Athens, how can you tell Plato from Aristotle?",o:["Plato is older and points upward", "Plato is younger, holds the Ethics and points down to the ground", "Plato sits alone on the steps in the foreground", "Plato wears armor and holds a sword"],x:"Plato’s upward gesture reflects his interest in the theoretical; Aristotle holds his Ethics."},
+{w:78,q:"Which features identify Pontormo’s Entombment of Christ as Mannerist?",o:["No clear perspective; weightless, elongated figures", "A stable pyramid and a single clear vanishing point at the center", "Spotlit darkness and figures in everyday clothing", "A gold background and frontal, hieratic figures"],x:"Pontormo replaces the Renaissance pyramid with a circle of dance-like figures; even the subject is debated."},
+{w:79,q:"Cranach’s Allegory of Law and Grace was a mass-produced woodcut. This supported its purpose because",o:["prints could spread Luther’s teaching widely","woodcuts were a luxury medium for royal patrons","prints were required to hang above church altars","woodcuts could not show religious figures"],x:"Made in consultation with Luther, the image teaches salvation through faith and grace, not good works."},
+{w:80,q:"Which symbols in Titian’s Venus of Urbino suggest a marriage picture?",o:["The sleeping dog, roses, myrtle in the window, and the attendants at the wedding chests", "A skull, an hourglass and a snuffed candle on the table beside her", "A scallop shell and the west wind", "A mirror reflecting two witnesses"],x:"The painting may commemorate Guidobaldo’s 1534 wedding, though the woman’s identity is still debated."},
+{w:85,q:"In Caravaggio’s Calling of Saint Matthew, Christ’s reaching hand is derived from Adam’s hand in Michelangelo’s Creation of Adam. The strongest reason is",o:["to present Christ as the second Adam", "to mock Michelangelo’s style as old-fashioned and out of date in Rome", "to show Christ in the pose of a Roman emperor", "to make the scene resemble a Byzantine icon"],x:"The gesture links creation and salvation at the moment of Matthew’s spiritual awakening."},
+{w:85,q:"Caravaggio’s strong light from an unseen source cutting through a dark room is called",o:["tenebrism","sfumato","atmospheric perspective","contrapposto"],x:"The light guides us to Matthew; his use of ordinary people and a contemporary setting was revolutionary."},
+{w:89,q:"Bernini placed carved members of the Cornaro family in box-like reliefs on the chapel’s side walls. This makes the Ecstasy of Saint Teresa",o:["a theatrical scene that we witness alongside the Cornaro family in their box-like balconies", "a private family portrait with no religious function in the chapel", "an example of Mannerism’s ambiguous space", "a reliquary that holds Saint Teresa’s remains"],x:"Hidden light, architecture, painting and sculpture form one installation meant to move believers."},
+{w:58,q:"Which pair best shows the shift from Romanesque to Gothic architecture?",o:["Sainte-Foy’s barrel vaults vs. Chartres’ glass", "Santa Sabina’s basilica plan vs. San Vitale’s octagonal central plan", "Hagia Sophia’s dome vs. Córdoba’s hypostyle hall", "Pazzi Chapel’s pilasters vs. Rucellai’s stacked orders"],x:"Romanesque churches use the round Roman arch and barrel vault; Gothic engineering opens the walls to light."}
+];
+const ESS=[
+{ty:"Continuity and change",w:66,t:"Annunciation Triptych (Merode Altarpiece)",pr:"Explain how the Annunciation Triptych demonstrates both continuity with and change from earlier traditions of religious art in Europe.",tasks:["Accurately identify the work (title, artist or workshop, period, date).","Describe the earlier tradition and at least one of its characteristics.","Explain how the work continues that tradition.","Explain how the work changes it, and why."],ev:["Continuity: the hinged triptych format, a sacred subject (the Annunciation) and a devotional purpose.","Change: the event takes place in a contemporary Flemish home rather than a heavenly setting.","Change: oil paint renders metal, smoke, rust and light in precise detail.","Ordinary objects carry sacred meaning: the shiny pot for Mary’s purity, Joseph’s mousetrap for the cross.","Why: prosperity in the Burgundian Netherlands increased demand for paintings for prayer at home."],cl:"The Merode Altarpiece continues the devotional purpose of earlier altarpieces but changes the tradition by placing the Annunciation in a contemporary Flemish home, painted in oil for private prayer."},
+{ty:"Continuity and change",w:68,t:"The Arnolfini Portrait",pr:"Explain whether The Arnolfini Portrait represents more continuity or more change within the Northern Renaissance artistic tradition. Support your claim with evidence.",tasks:["Accurately identify the work.","Make a defensible claim: more continuity or more change.","Use at least two pieces of specific visual or contextual evidence.","Explain how the evidence supports the claim."],ev:["Change: a double portrait of an Italian merchant and his wife, not a religious subject.","Change: set in their own home, displaying wealth through fur-lined clothing, oranges and a carpet.","Continuity: objects with possible religious meaning: the single candle, the dog, Passion scenes on the mirror frame.","Continuity: thin oil glazes and precise detail typical of Flemish painting.","The inscription “Johannes van Eyck was here” and the reflected figures suggest witnessing; scholars debate wedding, memorial and legal readings."],cl:"Van Eyck’s Arnolfini Portrait represents change within the Northern Renaissance tradition because it is a secular portrait of a merchant couple in their own home that displays their wealth."},
+{ty:"Contextual analysis",w:85,t:"Calling of Saint Matthew",pr:"Explain how the context of the Counter-Reformation shaped the form and content of Caravaggio’s Calling of Saint Matthew.",tasks:["Accurately identify the work.","Describe the relevant context: the Counter-Reformation.","Explain how that context shaped at least two choices of form or content.","Support with specific evidence."],ev:["The Counter-Reformation Church was concerned with the role of images; early Baroque artists offered new solutions.","Matthew and his companions are ordinary Romans in modern dress in a tavern, painted from live models.","Tenebrism: strong light from an unseen source guides the eye to Matthew at the moment of his awakening.","Christ’s hand, derived from Michelangelo’s Adam, presents him as the second Adam bringing salvation.","Location: the Contarelli Chapel in San Luigi dei Francesi, Rome, whose three paintings all tell Matthew’s story."],cl:"Caravaggio’s Calling of Saint Matthew answers the Counter-Reformation concern with religious images by staging a sacred moment in an ordinary Roman tavern, where light from an unseen source reveals Matthew’s call."},
+{ty:"Contextual analysis",w:56,t:"Great Mosque, Córdoba",pr:"Explain how interactions among cultures shaped the Great Mosque of Córdoba.",tasks:["Accurately identify the work.","Describe the cultural context of Umayyad Spain.","Explain at least two ways other cultures shaped its form or history.","Support with specific evidence."],ev:["Abd al-Rahman I, an exiled Umayyad prince, founded it in 786 and tried to recreate the grandeur of Damascus.","The site was a Roman temple, then a Visigothic church, then a mosque, then a church again.","Recycled Roman columns fill the hypostyle prayer hall.","The horseshoe arch was already common in Visigothic architecture; the mosque’s two-tiered arches adapt it.","After Córdoba was conquered in 1236 it became a cathedral, and a cathedral was built in its center in the 16th century."],cl:"The Great Mosque of Córdoba was shaped by cultural exchange: its exiled Umayyad builders reused Roman columns and the Visigothic horseshoe arch to create a new Islamic sacred space on a site sacred to earlier faiths."},
+{ty:"Contextual analysis",w:77,t:"Isenheim Altarpiece",pr:"Explain how the intended audience shaped the form and content of the Isenheim Altarpiece.",tasks:["Accurately identify the work.","Describe the intended audience.","Explain how that audience shaped at least two choices.","Support with specific evidence."],ev:["Audience: patients with ergotism in the hospital of the Antonine brothers at Isenheim.","Christ’s body is covered in livid spots, giving sick viewers a point of identification.","Saints Sebastian and Anthony flank the Crucifixion.","The opened views (Annunciation, Virgin and Child with musical angels, Resurrection) promise hope after suffering.","Hinged wings change what viewers see on feast days."],cl:"Grünewald designed the Isenheim Altarpiece for sick hospital patients, showing Christ’s body covered in sores so they could identify with his suffering and then find hope in the Resurrection inside."},
+{ty:"Continuity and change",w:78,t:"Entombment of Christ",pr:"Explain how Pontormo’s Entombment of Christ demonstrates change from the High Renaissance tradition.",tasks:["Accurately identify the work.","Describe at least one characteristic of the High Renaissance.","Explain how the work changes it, with evidence.","Explain why the change happened."],ev:["High Renaissance: stable, unified compositions such as the triangle of Christ in Leonardo’s Last Supper.","Pontormo uses no linear or atmospheric perspective; there is only one cloud and a bit of ground.","Bodies seem weightless; Christ’s heavy body is carried with no effort.","Elongated anatomy and a circle of figures replace the Renaissance pyramid.","Context: Reformation unrest and the Medici consolidation of power in Florence."],cl:"Pontormo’s Entombment breaks from High Renaissance balance by abandoning perspective and arranging weightless, elongated figures in a circle, creating elegance and tension instead of stability."},
+{ty:"Contextual analysis",w:79,t:"Allegory of Law and Grace",pr:"Explain how the Protestant Reformation shaped the form, materials and content of Cranach’s Allegory of Law and Grace.",tasks:["Accurately identify the work.","Describe the Reformation context.","Explain how the context shaped materials and content.","Support with specific evidence."],ev:["Cranach designed the image in consultation with Martin Luther.","Law side: Moses points to the tablets, Adam and Eve fall, a skeleton and demon drive the man toward hell.","Gospel side: John the Baptist points to the crucified Christ; the risen Christ stands above the empty tomb.","The tree is barren on the Law side and green on the Gospel side.","As a woodcut it was mass-produced and widely circulated, teaching salvation by faith and grace."],cl:"Cranach’s Allegory of Law and Grace turns Luther’s doctrine into a mass-produced teaching image, contrasting damnation under the Law with salvation through grace."},
+{ty:"Continuity and change",w:60,t:"Chartres Cathedral",pr:"Explain how Chartres Cathedral demonstrates both continuity with and change from Romanesque church architecture, such as the Church of Sainte-Foy.",tasks:["Accurately identify the work.","Describe characteristics of Romanesque architecture.","Explain continuity and change, with evidence.","Explain why the changes happened."],ev:["Continuity: a pilgrimage church built around a relic (the Virgin’s tunic), with sculpted portals.","Romanesque: the ancient Roman round arch and barrel vault, as at Sainte-Foy.","Change: pointed arches and rib vaults channel weight to piers.","Change: flying buttresses brace the walls so they open for stained glass, such as the Blue Virgin window.","Why: light was linked to the divine, an image of heaven on earth; most of the church was rebuilt after the 1194 fire."],cl:"Chartres keeps the Romanesque pilgrimage church’s focus on relics and sculpted portals, but its pointed rib vaults and flying buttresses replace heavy walls with stained glass to fill the interior with divine light."}
+];
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const PB=Object.fromEntries(P.map(p=>[p.id,p]));
+const WB=Object.fromEntries(W.map(w=>[w.n,w]));
+const col=p=>`var(--e${PB[p].er})`;
+const VW={};V.forEach((v,i)=>v[3].forEach(n=>(VW[n]=VW[n]||[]).push(i)));
+const slug=s=>norm(s).replace(/[^a-z]+/g,"-");
+const KEY="u3prep-known",EK="u3prep-essay";
+const load=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let known=new Set(load(KEY)||[]);
+const LK=w=>{const q=encodeURIComponent(w.q);return `<span class="lk"><a href="https://commons.wikimedia.org/w/index.php?search=${q}&title=Special%3AMediaSearch&type=image" target="_blank" rel="noopener">Photos</a><a href="${SH}${w.u}" target="_blank" rel="noopener">Smarthistory</a>${w.u2?`<a href="${SH}${w.u2}" target="_blank" rel="noopener">Smarthistory 2</a>`:""}</span>`};
+
+/* timeline */
+const Y0=200,Y1=1700,pc=y=>((y-Y0)/(Y1-Y0)*100);
+$("#axis").innerHTML=[200,500,800,1100,1400,1700].map(y=>`<i style="left:${pc(y)}%">${y}</i>`).join("");
+$("#timeline").innerHTML=P.map(p=>{const c=W.filter(w=>w.p===p.id).length,l=pc(p.s),wd=Math.max(pc(p.e)-l,1.2);return `<a class="row" href="#p-${p.id}"><span class="lb">${esc(p.n.split(" (")[0].split(":")[0])}</span><span class="tr"><span class="bar" style="left:${l}%;width:${wd}%;background:${col(p.id)}"></span><span class="ct" style="${l+wd>78?`right:${100-l}%`:`left:${l+wd}%`};color:${col(p.id)}">${c}</span></span></a>`}).join("");
+
+/* days + pairs */
+$("#days").innerHTML=DAYS.map((d,i)=>{const ws=W.filter(w=>d.p.includes(w.p)).map(w=>w.n);return `<div class="day" style="--c:var(--e${Math.min(i,4)})"><h3>${d.t}</h3><p>${esc(d.d)}</p><p class="w">Works ${ws.join(", ")} (${ws.length})</p><button class="btn ghost" data-day="${i}">Study these</button></div>`}).join("");
+$("#pairs").innerHTML=PAIRS.map(([ns,tx])=>{const ws=ns.map(n=>WB[n]);const SH={50:"Vienna Genesis",51:"San Vitale",52:"Hagia Sophia",55:"Lindisfarne Gospels",58:"Sainte-Foy",60:"Chartres Cathedral",61:"Bibles moralisées",62:"Röttgen Pietà",63:"Lamentation, Arena Chapel",64:"Golden Haggadah",66:"Merode Altarpiece",67:"Pazzi Chapel",68:"Arnolfini Portrait",70:"Palazzo Rucellai",72:"Birth of Venus",75:"Sistine Chapel",76:"School of Athens",80:"Venus of Urbino",85:"Calling of Saint Matthew",89:"Ecstasy of Saint Teresa"};const short=w=>SH[w.n]||w.t;return `<div class="pair"><h3>${ws.map(w=>`<a href="#w-${w.n}">${esc(short(w))} (${w.n})</a>`).join(ns.length>2?", ":` <span class="vs">vs.</span> `)}</h3><p>${esc(tx)}</p><ul class="cmp">${ws.map(w=>`<li><b>${w.n} ${esc(short(w))}</b> ${LK(w)}</li>`).join("")}</ul></div>`}).join("");
+const paintProg=()=>{const k=W.filter(w=>known.has(w.n)).length;$("#progtxt").textContent=`You have marked ${k} of ${W.length} works as known.`;$("#progbar").style.width=(k/W.length*100)+"%"};
+
+/* works */
+let wsel=[];
+$("#wper").innerHTML=`<button class="chip" data-p="" aria-pressed="true">All periods</button>`+P.map(p=>`<button class="chip" data-p="${p.id}" aria-pressed="false">${esc(p.n.split(" (")[0].split(":")[0])}</button>`).join("");
+$("#wlist").innerHTML=P.map(p=>{const ws=W.filter(w=>w.p===p.id);return `<section class="per" id="p-${p.id}" style="--c:${col(p.id)}" data-p="${p.id}"><header><div><h2>${esc(p.n)}</h2><p class="dt">${esc(p.d)} · ${ws.length} work${ws.length>1?"s":""}</p><p class="spot">${esc(p.spot)}</p></div><div><b>The look</b><ul>${p.look.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><p class="cc">${esc(p.cc)}</p></div></header><div class="grid">${ws.map(card).join("")}</div></section>`}).join("");
+function card(w){const vs=(VW[w.n]||[]);return `<article class="card${known.has(w.n)?" known":""}" id="w-${w.n}" data-n="${w.n}" data-s="${esc(norm([w.t,w.a,w.h,w.pl,...w.k].join(" ")))}"><div class="top"><span class="num">${w.n}</span><h3>${esc(w.t)}</h3></div><p class="id"><b>${esc(w.a)}</b> · ${esc(w.d)}</p><p class="id">${esc(w.m)}${w.pl?` · ${esc(w.pl)}`:""}</p><p class="hook">${esc(w.h)}</p><details><summary>Know it for the test</summary><p class="see"><b>What you’ll see:</b> ${esc(w.see)}</p><ul>${w.k.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details>${vs.length?`<div class="vchips">${vs.map(i=>`<button class="vc" data-v="${i}" aria-expanded="false">${esc(V[i][0])}</button>`).join("")}</div><p class="vdef" hidden></p>`:""}<div class="foot">${LK(w)}<label class="tg"><input type="checkbox" class="kn" ${known.has(w.n)?"checked":""}> I know this one</label></div></article>`}
+const wfilt=()=>{const q=norm($("#wq").value.trim()),hide=$("#wunk").checked;let any=0;document.querySelectorAll(".per").forEach(s=>{let k=0;const pon=!wsel.length||wsel.includes(s.dataset.p);s.querySelectorAll(".card").forEach(c=>{const on=pon&&(!q||c.dataset.s.includes(q))&&!(hide&&known.has(+c.dataset.n));c.hidden=!on;if(on)k++});s.hidden=!k;any+=k});$("#wnone").hidden=!!any};
+const setSel=a=>{wsel=a;document.querySelectorAll("#wper .chip").forEach(b=>b.setAttribute("aria-pressed",a.length?a.length===1&&b.dataset.p===a[0]:b.dataset.p===""));wfilt()};
+$("#wper").addEventListener("click",e=>{const b=e.target.closest(".chip");if(b)setSel(b.dataset.p?[b.dataset.p]:[])});
+$("#wq").addEventListener("input",wfilt);$("#wunk").addEventListener("change",wfilt);
+$("#wlist").addEventListener("click",e=>{const b=e.target.closest(".vc");if(!b)return;const c=b.closest(".card"),d=c.querySelector(".vdef"),open=b.getAttribute("aria-expanded")==="true";c.querySelectorAll(".vc").forEach(x=>x.setAttribute("aria-expanded","false"));if(open){d.hidden=true;return}b.setAttribute("aria-expanded","true");const v=V[+b.dataset.v];d.innerHTML=`<b>${esc(v[0])}:</b> ${esc(v[2])} <a href="#t-${slug(v[0])}">All works for this term</a>`;d.hidden=false});
+$("#wlist").addEventListener("change",e=>{if(!e.target.classList.contains("kn"))return;const c=e.target.closest(".card"),n=+c.dataset.n;e.target.checked?known.add(n):known.delete(n);c.classList.toggle("known",e.target.checked);save(KEY,[...known]);paintProg()});
+$("#days").addEventListener("click",e=>{const b=e.target.closest("[data-day]");if(!b)return;const d=DAYS[+b.dataset.day];location.hash="works";setSel(d.p);document.querySelectorAll("#wper .chip").forEach(x=>x.setAttribute("aria-pressed",d.p.includes(x.dataset.p)));setTimeout(()=>$("#p-"+d.p[0]).scrollIntoView({block:"start"}),30)});
+
+/* sets for drills */
+const SETS=[["all","All 35 works",()=>W],...DAYS.map((d,i)=>[`d${i}`,`${d.t}: ${d.d.replace(", then the full practice test","")}`,()=>W.filter(w=>d.p.includes(w.p))]),["unk","Works I haven’t marked as known",()=>W.filter(w=>!known.has(w.n))]];
+const opt=SETS.map(s=>`<option value="${s[0]}">${esc(s[1])}</option>`).join("");
+$("#dper").innerHTML=opt;$("#mper").innerHTML=opt.replace("All 35 works","All works");
+const getSet=v=>{const s=SETS.find(x=>x[0]===v)[2]();return s.length?s:W};
+
+/* flashcards */
+let D=[],di=0,miss=[],tally=0;
+const pname=w=>PB[w.p].n;
+function dshow(){const f=$("#flash");if(di>=D.length){const pct=Math.round(tally/(D.length*3)*100);f.innerHTML=`<p class="cnt">Done</p><p class="clue"><b>${tally} of ${D.length*3}</b> parts correct (${pct}%).</p>${miss.length?`<div class="res">Review these:<ul>${miss.map(w=>`<li><a href="#w-${w.n}">${w.n}. ${esc(w.t)}</a></li>`).join("")}</ul></div><div class="row2"><button class="btn" id="dretry">Retry the ones I missed</button></div>`:"<p>Perfect round.</p>"}`;return}
+const w=D[di];f.innerHTML=`<p class="cnt">Card ${di+1} of ${D.length}</p><p class="clue"><b>What you see:</b> ${esc(w.see)}</p><div class="lk" style="font-size:15px">${LK(w)}</div><div class="row2"><button class="btn" id="drev">Reveal the answer</button></div>`}
+function drev(){const w=D[di];$("#flash").innerHTML=`<p class="cnt">Card ${di+1} of ${D.length} · Mark what you got right</p><div class="ans"><label><input type="checkbox"><span>Title</span>${esc(w.t)}</label><label><input type="checkbox"><span>Artist</span>${esc(w.a)}</label><label><input type="checkbox"><span>Period</span>${esc(pname(w))} (${esc(w.d)})</label></div><p class="hook" style="--c:${col(w.p)}">${esc(w.h)}</p><div class="row2"><button class="btn" id="dnext">Next card</button></div>`}
+$("#dstart").addEventListener("click",()=>{D=shuf(getSet($("#dper").value));di=0;miss=[];tally=0;dshow()});
+$("#flash").addEventListener("click",e=>{if(e.target.id==="drev")drev();else if(e.target.id==="dnext"){const n=[...document.querySelectorAll("#flash .ans input")].filter(x=>x.checked).length;tally+=n;if(n<3)miss.push(D[di]);di++;dshow()}else if(e.target.id==="dretry"){D=shuf(miss);di=0;miss=[];tally=0;dshow()}});
+
+/* period sort */
+let S=[],si=0,sok=0;
+function sshow(){const b=$("#sort");if(!S.length){S=shuf(W);si=0;sok=0}if(si>=S.length){b.innerHTML=`<p class="clue">${sok} of ${S.length} correct.</p><button class="btn" id="sagain">Play again</button>`;return}const w=S[si],wrong=shuf(P.filter(p=>p.id!==w.p)).slice(0,3);b.innerHTML=`<p class="cnt">${si+1} of ${S.length} · ${sok} correct</p><p class="clue"><b>${esc(w.t)}</b><br><span style="color:var(--mute)">${esc(w.a)}</span></p><div class="opts">${shuf([PB[w.p],...wrong]).map(p=>`<button class="opt" data-p="${p.id}">${esc(p.n)}</button>`).join("")}</div><div id="sfb"></div>`}
+$("#sort").addEventListener("click",e=>{if(e.target.id==="sagain"){S=[];sshow();return}if(e.target.id==="snext"){si++;sshow();return}const b=e.target.closest(".opt");if(!b||b.disabled)return;const w=S[si],ok=b.dataset.p===w.p;if(ok)sok++;document.querySelectorAll("#sort .opt").forEach(x=>{x.disabled=true;if(x.dataset.p===w.p)x.classList.add("good")});if(!ok)b.classList.add("badc");$("#sfb").innerHTML=`<p class="fb">${ok?"Correct.":"Not quite."} ${esc(w.t)} is ${esc(PB[w.p].n)}, ${esc(w.d)}. ${esc(PB[w.p].spot)}</p><button class="btn" id="snext">Next</button>`});
+sshow();
+
+/* MCQ */
+let M=[],mi=0,ms=0,mwrong={};
+function mstart(list,n){M=shuf(list).slice(0,n).map(q=>({...q,oo:shuf(q.o.map((t,i)=>({t,ok:i===0})))}));mi=0;ms=0;mwrong={};mshow()}
+function mshow(){const b=$("#mbox");if(mi>=M.length){const pct=Math.round(ms/M.length*100);const rv=Object.entries(mwrong).sort((a,b)=>b[1]-a[1]);b.innerHTML=`<p class="cnt">Finished · practice only, not the questions on your summative assessment</p><p class="clue"><b>${ms} of ${M.length}</b> correct (${pct}%).</p>${rv.length?`<div class="res">Review these periods first:<ul>${rv.map(([p,c])=>`<li><a href="#p-${p}">${esc(PB[p].n)}</a>: ${c} missed</li>`).join("")}</ul></div>`:"<p>Nothing missed.</p>"}`;return}
+const q=M[mi],w=WB[q.w];b.innerHTML=`<p class="cnt">Question ${mi+1} of ${M.length} · Score ${ms} · Work ${w.n}, ${esc(PB[w.p].n)}</p><p class="clue">${esc(q.q)}</p><div class="opts">${q.oo.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o.t)}</button>`).join("")}</div><div id="mfb"></div>`}
+$("#mbox").addEventListener("click",e=>{if(e.target.id==="mnext"){mi++;mshow();return}const b=e.target.closest(".opt");if(!b||b.disabled)return;const q=M[mi],o=q.oo[+b.dataset.i];if(o.ok)ms++;else{const p=WB[q.w].p;mwrong[p]=(mwrong[p]||0)+1}document.querySelectorAll("#mbox .opt").forEach((x,i)=>{x.disabled=true;if(q.oo[i].ok)x.classList.add("good")});if(!o.ok)b.classList.add("badc");$("#mfb").innerHTML=`<p class="fb"><b>${o.ok?"Correct.":"Not quite."}</b> ${esc(q.x)} <a href="#w-${q.w}">Review work ${q.w}</a></p><button class="btn" id="mnext">${mi+1<M.length?"Next question":"See results"}</button>`;$("#mnext").focus()});
+const pick30=()=>{const by={};MCQ.forEach(q=>(by[q.w]=by[q.w]||[]).push(q));const first=shuf(Object.values(by).map(a=>shuf(a)[0]));const rest=shuf(MCQ.filter(q=>!first.includes(q)));return [...first,...rest].slice(0,30)};
+$("#m30").addEventListener("click",()=>mstart(pick30(),30));
+$("#m10").addEventListener("click",()=>{const ns=new Set(getSet($("#mper").value).map(w=>w.n));mstart(MCQ.filter(q=>ns.has(q.w)),10)});
+
+/* essay */
+$("#eprompt").innerHTML=ESS.map((e,i)=>`<option value="${i}">${esc(e.ty)}: ${esc(e.t)}</option>`).join("");
+const eshow=i=>{const e=ESS[i];$("#ebox").innerHTML=`<span class="ty">${esc(e.ty)} · work ${e.w}</span><h3>${esc(e.pr)}</h3><b>In your response you should:</b><ol>${e.tasks.map(t=>`<li>${esc(t)}</li>`).join("")}</ol><details class="hint"><summary>Evidence bank (try first without it)</summary><ul>${e.ev.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details><details class="hint"><summary>One possible claim</summary><p style="margin:4px 0">${esc(e.cl)}</p><p style="margin:4px 0;font-size:14px;color:var(--mute)">Other defensible claims are possible; yours should take a position you can prove.</p></details>`};
+$("#eprompt").addEventListener("change",e=>eshow(+e.target.value));
+$("#erand").addEventListener("click",()=>{const i=Math.floor(Math.random()*ESS.length);$("#eprompt").value=i;eshow(i)});
+eshow(0);
+let left=900,tm=null;
+const fmt=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;
+const ph=s=>s>720?"Plan: claim and evidence":s>120?"Write":s>0?"Check your work":"Time";
+const tick=()=>{$("#etime").textContent=fmt(left);$("#ephase").textContent=tm||left<900?ph(left):"Ready"};
+$("#ego").addEventListener("click",()=>{if(tm){clearInterval(tm);tm=null;$("#ego").textContent="Resume";return}if(left<=0)left=900;tm=setInterval(()=>{left--;tick();if(left<=0){clearInterval(tm);tm=null;$("#ego").textContent="Start timer"}},1000);$("#ego").textContent="Pause";tick()});
+$("#ereset").addEventListener("click",()=>{clearInterval(tm);tm=null;left=900;$("#ego").textContent="Start timer";tick()});
+const ta=$("#etext");ta.value=load(EK)||"";
+const wc=()=>{$("#ewc").textContent=`${(ta.value.trim().match(/\S+/g)||[]).length} words`};wc();
+ta.addEventListener("input",()=>{save(EK,ta.value);wc()});
+$("#ecopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(ta.value);$("#ecopy").textContent="Copied"}catch(e){ta.select();$("#ecopy").textContent="Selected: press Ctrl or Cmd + C"}setTimeout(()=>$("#ecopy").textContent="Copy my essay",2500)});
+
+/* vocab */
+const CATS=["All",...new Set(V.map(v=>v[1]))];let vcat="All";
+$("#vcat").innerHTML=CATS.map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${c==="All"}">${esc(c)}</button>`).join("");
+const wl=ns=>ns.map(n=>`<a href="#w-${n}">${n}</a>`).join("");
+$("#vgrid").innerHTML=V.map(v=>`<div class="vt" id="t-${slug(v[0])}" data-c="${esc(v[1])}" data-s="${esc(norm(v[0]+" "+v[2]))}"><span class="c">${esc(v[1])}</span><h3>${esc(v[0])}</h3><p class="d">${esc(v[2])}</p><p class="ws">${v[3].length?"Works: "+wl(v[3]):"Not illustrated by works on this test"}</p></div>`).join("");
+$("#xgrid").innerHTML=X.map(v=>`<div class="vt"><h3>${esc(v[0])}</h3><p>${esc(v[1])}</p><p class="ws">Works: ${wl(v[2])}</p></div>`).join("");
+const vfilt=()=>{const q=norm($("#vq").value.trim());document.querySelectorAll("#vgrid .vt").forEach(t=>t.hidden=!((vcat==="All"||t.dataset.c===vcat)&&(!q||t.dataset.s.includes(q))))};
+$("#vcat").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;vcat=b.dataset.c;document.querySelectorAll("#vcat .chip").forEach(x=>x.setAttribute("aria-pressed",x===b));vfilt()});
+$("#vq").addEventListener("input",vfilt);
+$("#vstudy").addEventListener("change",e=>{$("#v-vocab").classList.toggle("study",e.target.checked);document.querySelectorAll(".vt.show").forEach(t=>t.classList.remove("show"))});
+$("#vgrid").addEventListener("click",e=>{const t=e.target.closest(".vt");if(t&&$("#v-vocab").classList.contains("study"))t.classList.add("show")});
+
+/* routing */
+const VIEWS=["plan","works","ids","mcq","essay","vocab"];
+const route=()=>{const h=decodeURIComponent(location.hash.slice(1));let v=VIEWS.includes(h)?h:"plan",el=null;
+if(/^(w|p)-/.test(h)){v="works";el=document.getElementById(h)}
+else if(h.startsWith("t-")){v="vocab";el=document.getElementById(h)}
+VIEWS.forEach(s=>$("#v-"+s).hidden=s!==v);
+document.querySelectorAll("nav a").forEach(a=>a.dataset.v===v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+if(el){if(v==="works"&&(el.hidden||el.closest("#wlist [hidden]"))){$("#wq").value="";$("#wunk").checked=false;setSel([])}if(v==="vocab"&&el.hidden){$("#vq").value="";vcat="All";document.querySelectorAll("#vcat .chip").forEach(x=>x.setAttribute("aria-pressed",x.dataset.c==="All"));vfilt()}
+requestAnimationFrame(()=>{el.scrollIntoView({block:"start"});if(el.matches(".card,.vt")){el.classList.add("hit");const d=el.querySelector("details");if(d)d.open=true;setTimeout(()=>el.classList.remove("hit"),2200)}})}
+else if(VIEWS.includes(h)||!h)window.scrollTo(0,0)};
+addEventListener("hashchange",route);
+paintProg();wfilt();route();
+}
+</script>
+</body>
+</html>
